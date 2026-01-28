@@ -167,6 +167,6 @@ EMP offers a range of modules to support work execution, performance tracking, H
 
 **Quick Links:**
 
-* [[Home / Overview](https://github.com/SOHUB/EMP/wiki/Home)](Home)
-* [[Getting Started](https://github.com/SOHUB/EMP/wiki/Getting-Started)](Getting-Started)
-* [[Roles & Permissions](https://github.com/SOHUB/EMP/wiki/Roles-and-Permissions)](Roles-and-Permissions)
+* [[Home / Overview](https://github.com/SOHUB/EMP/wiki/Home / Overview)](Home)
+* [[Getting Started](https://github.com/SOHUB/EMP/wiki/Getting Started)](Getting-Started)
+* [[Roles & Permissions](https://github.com/SOHUB/EMP/wiki/Roles & Permissions)](Roles-and-Permissions)
