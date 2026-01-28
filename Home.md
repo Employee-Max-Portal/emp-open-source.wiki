@@ -1,61 +1,61 @@
-# EMP Wiki – Home / Overview
+# EMP Wiki – Home / Overview (Detailed)
 
-**What is EMP?**  
-EMP (Employee Max Portal) is a system-first **Business Operating System** designed to streamline work execution, ensure accountability, and remove unnecessary human effort from coordination, reminders, and reporting. 
+**What is EMP?**
+EMP (Employee Max Portal) is a system-first **Business Operating System** built to streamline execution, reduce unnecessary human effort, and enforce accountability without micromanagement. It moves responsibility from humans to systems, enabling clarity, scalable execution, and outcome-driven performance.
 
 ---
 
 ## Why EMP Exists
 
-Across most Bangladeshi organizations, a large portion of daily effort is spent **coordinating work instead of executing it**. Manual follow-ups, reliance on memory, and separate reporting processes lead to errors, delays, and stress. EMP solves these problems by **making the system responsible for remembering, notifying, and reporting**, enabling teams to focus purely on execution.
+In most organizations, a large portion of daily effort is spent coordinating work instead of executing it. Manual follow-ups, reliance on memory, and separate reporting processes lead to mistakes, delays, and stress.
 
-### Core Problems EMP Solves
-1. **Coordination Tax** – Teams waste time chasing updates; EMP automates task tracking.  
-2. **Memory Dependency** – Tasks and deadlines no longer live in people’s heads; EMP centralizes ownership.  
-3. **Reactive Follow-ups** – EMP sends proactive notifications before delays happen.  
-4. **Manual Reporting** – Reports are automatically generated from actual work activity.  
-5. **Subjective Performance Evaluation** – EMP tracks measurable outcomes for fair evaluation.  
-6. **Micromanagement** – EMP enforces accountability through structure, not surveillance.  
-7. **Chaos Without Control** – EMP creates clarity and reduces the need for excessive meetings or approvals.  
-8. **Scaling Challenges** – EMP enables team growth without proportional management load.  
-9. **Outcome Focus** – EMP tracks results, not employee behavior.  
-10. **Stressful Operations** – EMP creates predictable operational rhythm for calm, clear workflows.
+EMP solves these issues by:
+
+1. **Removing Coordination Tax** – Automates task tracking, reminders, and follow-ups.
+2. **Making System the Single Source of Truth** – Ownership, status, and expected outcomes are recorded centrally.
+3. **Proactive Alerts** – Notifies relevant stakeholders before deadlines or issues escalate.
+4. **Automatic Reporting** – Generates reports from real work activity.
+5. **Objective Performance Evaluation** – Tracks measurable outcomes over time.
+6. **Accountability Through Structure** – Enforces responsibility without surveillance.
+7. **Reducing Operational Chaos** – Provides clarity and visibility without adding control layers.
+8. **Supporting Growth Without Operational Overload** – Enables scalable execution.
+9. **Focusing on Work Outcomes** – Emphasizes results over attendance or behavior monitoring.
+10. **Creating Predictable Operations** – Establishes a calm, clear, and stress-free workflow.
 
 ---
 
-## Key Principles of EMP
+## Core Principles of EMP
 
-- **System First** – The system remembers, not humans.  
-- **Visibility over Micromanagement** – Everyone sees progress and accountability.  
-- **Outcome-driven** – Focus on results, timelines, and quality.  
-- **Proactive Alerts** – Notifications prevent issues before they escalate.  
-- **Automated Reporting** – Reports are by-products of work, not extra tasks.  
-- **Clear Ownership & Roles** – Everyone knows what they are responsible for.  
+* **System First:** The system remembers, humans focus on execution.
+* **Visibility Over Micromanagement:** Everyone can see task ownership and progress.
+* **Outcome-Driven:** Focused on results, timelines, and quality.
+* **Proactive Alerts & Automated Reporting:** Ensures timely follow-ups and consistent reporting.
+* **Clear Ownership & Roles:** Responsibilities and expectations are transparent.
 
 ---
 
 ## Target Audience
 
-- **Employees:** track tasks, submit leaves, update status, see progress.  
-- **Managers:** monitor workflow, approve tasks, track KPIs, generate reports.  
-- **Admin / HR:** configure company policies, roles, rules, and workflows.  
+* **Employees:** Task tracking, status updates, leave requests, goal progress.
+* **Managers:** Monitor workflows, approve tasks, track KPIs, generate reports.
+* **Admins / HR:** Configure policies, roles, workflows, and oversee organizational setup.
 
 ---
 
 ## Quick Links to Key Pages
 
-- [Core Philosophy & WHY](Core-Philosophy)  
-- [Getting Started](Getting-Started)  
-- [Features](Features)  
-- [Roles & Permissions](Roles-and-Permissions)  
-- [System Architecture & Developer Guide](System-Architecture)  
-- [Open Source vs EMP Cloud](Open-Source-vs-EMP-Cloud)  
-- [FAQ & Troubleshooting](FAQ)  
-- [Contact / Contribution Guide](Contact)
+* [[Core Philosophy & WHY](https://chatgpt.com/c/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
+* [[Features](https://chatgpt.com/c/Features)](Features)
+* [[Roles & Permissions](https://chatgpt.com/c/Roles-and-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://chatgpt.com/c/System-Architecture)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://chatgpt.com/c/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://chatgpt.com/c/FAQ)](FAQ)
+* [[Contact / Contribution Guide](https://chatgpt.com/c/Contact)](Contact)
 
 ---
 
 ## Visual / Optional Section
 
-- **Workflow Diagram:** EMP flow from task creation → assignment → reminders → execution → report generation.  
-- **Screenshot / Mockup:** Dashboard overview, tasks, and notifications (use future screenshots of EMP portal).
+* **Workflow Diagram:** Task assignment → Notifications → Execution → Reporting.
+* **Screenshot / Mockup:** EMP dashboard showing tasks, reminders, and performance metrics (future update).
