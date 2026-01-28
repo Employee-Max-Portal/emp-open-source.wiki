@@ -1,4 +1,4 @@
-
+## Quick Links to Key Pages
 
 - [Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)
 - [Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)
