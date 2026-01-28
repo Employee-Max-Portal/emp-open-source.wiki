@@ -1,4 +1,4 @@
-# EMP Wiki – Features (Detailed, Module-Wise)
+# EMP Wiki – Features 
 
 EMP offers a range of modules to support work execution, performance tracking, HR operations, payroll, compliance, and delivery control. Each module is detailed below with step-by-step usage, roles, and best practices.
 
@@ -165,8 +165,13 @@ EMP offers a range of modules to support work execution, performance tracking, H
 
 ---
 
-**Quick Links:**
+## Quick Links to Key Pages
 
-* [[Home / Overview](https://github.com/SOHUB/EMP/wiki/Home / Overview)](Home)
-* [[Getting Started](https://github.com/SOHUB/EMP/wiki/Getting Started)](Getting-Started)
-* [[Roles & Permissions](https://github.com/SOHUB/EMP/wiki/Roles & Permissions)](Roles-and-Permissions)
+* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
