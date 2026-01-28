@@ -51,7 +51,7 @@ EMP solves these issues by:
 * [[System Architecture & Developer Guide](https://chatgpt.com/c/System-Architecture)](System-Architecture)
 * [[Open Source vs EMP Cloud](https://chatgpt.com/c/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
 * [[FAQ & Troubleshooting](https://chatgpt.com/c/FAQ)](FAQ)
-* [[Contact / Contribution Guide](https://chatgpt.com/c/Contact)](Contact)
+* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
 
 ---
 
