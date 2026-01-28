@@ -167,6 +167,6 @@ EMP offers a range of modules to support work execution, performance tracking, H
 
 **Quick Links:**
 
-* [[Home / Overview](https://chatgpt.com/c/Home)](Home)
-* [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-* [[Roles & Permissions](https://chatgpt.com/c/Roles-and-Permissions)](Roles-and-Permissions)
+* [[Home / Overview](https://github.com/SOHUB/EMP/wiki/Home)](Home)
+* [[Getting Started](https://github.com/SOHUB/EMP/wiki/Getting-Started)](Getting-Started)
+* [[Roles & Permissions](https://github.com/SOHUB/EMP/wiki/Roles-and-Permissions)](Roles-and-Permissions)
