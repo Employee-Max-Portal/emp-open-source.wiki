@@ -1,4 +1,4 @@
-# EMP Wiki – Home / Overview (Detailed)
+# EMP Wiki – Home / Overview 
 
 **What is EMP?**
 EMP (Employee Max Portal) is a system-first **Business Operating System** built to streamline execution, reduce unnecessary human effort, and enforce accountability without micromanagement. It moves responsibility from humans to systems, enabling clarity, scalable execution, and outcome-driven performance.
