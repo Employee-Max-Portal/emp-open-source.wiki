@@ -45,7 +45,7 @@ EMP solves these issues by:
 ## Quick Links to Key Pages
 
 * [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting-Started)](Getting-Started)
+* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
 * [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
 * [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-and-Permissions)](Roles-and-Permissions)
 * [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture)](System-Architecture)
