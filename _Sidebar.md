@@ -1,5 +1,6 @@
 ## Quick Links to Key Pages
 
+- [Home / Overview](https://github.com/SOHUB/EMP/wiki/Home / Overview)
 - [Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)
 - [Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)
 - [Features](https://github.com/ryuk31435/EMP/wiki/Features)
