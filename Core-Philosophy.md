@@ -77,8 +77,13 @@ EMP exists to reduce unnecessary human effort by shifting operational responsibi
 
 ---
 
-**Quick Links:**
+## Quick Links to Key Pages
 
-* [[Home / Overview](https://chatgpt.com/c/Home)](Home)
-* [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-* [[Features](https://chatgpt.com/c/Features)](Features)
+* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
