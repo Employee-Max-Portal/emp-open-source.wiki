@@ -102,6 +102,6 @@ EMP assigns **roles and permissions** to ensure that each user has the correct a
 ## Quick Links
 
 * [[Home / Overview](https://github.com/SOHUB/EMP/wiki/Home / Overview)](Home)
-* [[Getting Started](https://chatgpt.com/c/Getting Started)](Getting-Started)
+* [[Getting Started](https://github.com/SOHUB/EMP/wiki/Getting Started)](Getting-Started)
 * [[Features](https://github.com/SOHUB/EMP/wiki/Features)](Features)
 * [[System Architecture & Developer Guide](https://github.com/SOHUB/EMP/wiki/System Architecture)](System-Architecture)
