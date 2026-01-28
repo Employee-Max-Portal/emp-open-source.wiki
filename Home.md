@@ -50,7 +50,7 @@ EMP solves these issues by:
 * [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
 * [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
 * [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ)](FAQ)
+* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
 * [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
 
 ---
