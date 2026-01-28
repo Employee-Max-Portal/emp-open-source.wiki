@@ -44,13 +44,13 @@ EMP solves these issues by:
 
 ## Quick Links to Key Pages
 
-* [[Core Philosophy & WHY](https://chatgpt.com/c/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-* [[Features](https://chatgpt.com/c/Features)](Features)
-* [[Roles & Permissions](https://chatgpt.com/c/Roles-and-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://chatgpt.com/c/System-Architecture)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://chatgpt.com/c/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://chatgpt.com/c/FAQ)](FAQ)
+* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting-Started)](Getting-Started)
+* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-and-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ)](FAQ)
 * [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
 
 ---
