@@ -1,4 +1,4 @@
-# EMP Wiki – Core Philosophy & WHY (Detailed)
+# EMP Wiki – Core Philosophy & WHY 
 
 ## Introduction
 
