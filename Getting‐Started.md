@@ -1,4 +1,4 @@
-# EMP Wiki – Getting Started (Detailed)
+# EMP Wiki – Getting Started 
 
 ## Introduction
 
@@ -88,9 +88,13 @@ This guide helps **new users, managers, and admins** quickly start using EMP. It
 
 ---
 
-## Quick Links
+## Quick Links to Key Pages
 
-* [[Home / Overview](https://chatgpt.com/c/Home)](Home)
-* [[Core Philosophy & WHY](https://chatgpt.com/c/Core-Philosophy)](Core-Philosophy)
-* [[Features](https://chatgpt.com/c/Features)](Features)
-* [[Roles & Permissions](https://chatgpt.com/c/Roles-and-Permissions)](Roles-and-Permissions)
+* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
