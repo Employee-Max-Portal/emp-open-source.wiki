@@ -1,100 +1,102 @@
-# EMP Wiki – Getting Started 
+# EMP Wiki – Getting Started
 
 ## Introduction
+Welcome to **EMP (Employee Max Portal)**. This guide helps new users, managers, and admins quickly start using EMP. EMP is designed to reduce manual follow-ups, provide clarity on tasks, and enable outcome-driven performance.
 
-This guide helps **new users, managers, and admins** quickly start using EMP. It covers login, dashboard overview, tasks, notifications, and admin setup for proper configuration.
+> **Key Rule:** EMP works best when work is executed **inside the system — not around it**.
 
 ---
 
-## 1. Users – Step by Step
+## 1️⃣ Getting Started for Employees
+Employees use EMP to execute work efficiently and track progress automatically.
 
 ### 1.1 Login
-
-* Go to EMP portal URL.
-* Enter credentials (username/email + password).
-* Forgot password? Click **Reset Password** link.
+1. Go to your EMP portal URL.
+2. Enter your credentials (username/email and password).
+3. Forgot your password? Click **Reset Password**.
 
 ### 1.2 Dashboard Overview
-
-* **Tasks Section:** Shows assigned tasks with status (Pending, In Progress, Completed).
-* **Notifications:** Alerts for approvals, deadlines, or updates.
-* **Goals/Performance:** Track personal KPIs and goal progress.
-* **Quick Links:** Access leave requests, reports, and team updates.
+- **Tasks Section:** Shows assigned tasks (Pending, In Progress, Completed).
+- **Notifications:** Alerts for approvals, deadlines, or updates.
+- **Goals / Performance:** Track personal KPIs and progress.
+- **Quick Links:** Access leave requests, reports, and team updates.
 
 ### 1.3 Task Management
-
-* Open assigned task → update status → add comments if needed.
-* Completed tasks are automatically logged in reporting.
-* Attach supporting files if required.
+- Open an assigned task, update the status, and add comments if needed.
+- Completed tasks are automatically logged in reports.
+- Attach supporting files if required.
 
 ### 1.4 Leave & Attendance
-
-* Submit leave request → Manager approval required.
-* Attendance automatically tracked via system (if integrated).
-* View leave balance and history.
+- Submit leave requests (manager approval required).
+- Attendance is tracked automatically (if integrated).
+- View leave balance and leave history.
 
 ### 1.5 Notifications & Alerts
+- Receive proactive reminders for upcoming deadlines.
+- Get alerts for pending approvals and overdue tasks.
+- Customize alert preferences from **Settings**.
 
-* System sends proactive reminders for upcoming deadlines.
-* Alerts for pending approvals and overdue tasks.
-* Customize alert preferences in settings.
-
----
-
-## 2. Admins / Managers – Step by Step
-
-### 2.1 Organization Setup
-
-* Configure company name, branches, departments.
-* Add roles and assign employees to proper departments.
-
-### 2.2 Workflow & Policy Configuration
-
-* Define workflows for task approvals, leave, payroll, and reporting.
-* Set organizational policies (attendance rules, escalation rules).
-
-### 2.3 User Management
-
-* Add or remove employees.
-* Assign roles: Employee, Manager, Admin.
-* Configure access permissions based on role.
-
-### 2.4 Task & Performance Monitoring
-
-* Monitor tasks assigned across teams.
-* Approve or reject leave requests.
-* Track KPIs, goals, and departmental performance.
-* Generate auto-reports for payroll, HR, and operations.
-
-### 2.5 Notifications & Alerts Management
-
-* Configure system-wide alerts for deadlines, approvals, and escalations.
-* Ensure managers receive proper notifications for pending actions.
-
-### 2.6 Reporting & Insights
-
-* Access real-time reports generated from actual work activity.
-* Track employee performance, department KPIs, and operational metrics.
-* Export reports in CSV/PDF formats for audits or meetings.
+**Daily Flow for Employees**
+1. Log in and review assigned work.
+2. Execute tasks and update statuses.
+3. Let the system handle reporting and reminders.
 
 ---
 
-## 3. Tips for Smooth Start
+## 2️⃣ Getting Started for Managers
+Managers gain visibility without micromanagement and focus on outcomes.
 
-* **Bookmark dashboard** for easy access.
-* **Regularly check notifications** to avoid overdue tasks.
-* **Review assigned roles & permissions** to ensure accurate access.
-* **Use demo login** (if available) to explore EMP features before full deployment.
+### 2.1 Assign & Monitor Work
+- Assign tasks and goals with clear ownership.
+- Monitor dashboards instead of chasing updates.
+- Intervene only when alerts are triggered.
+
+### 2.2 Approvals & Workflow
+- Approve or reject leave and task requests.
+- Monitor workflow compliance and escalate issues when necessary.
+
+### 2.3 Reporting & Insights
+- Generate outcome-based reports instantly.
+- Track team KPIs, performance, and departmental progress.
+
+**Management Flow**
+1. Assign work with clear ownership.
+2. Monitor dashboards and alerts.
+3. Review outcome-based reports.
 
 ---
 
-## Quick Links to Key Pages
+## 3️⃣ Getting Started for Admins / HR
+Admins configure EMP to ensure smooth execution and system integrity.
 
-* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
-* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
-* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
-* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
+### 3.1 Organization Setup
+- Configure company name, branches, and departments.
+- Add roles and assign employees to departments.
+
+### 3.2 Workflow & Policy Configuration
+- Define workflows for tasks, leave, payroll, and reporting.
+- Set organizational policies such as attendance rules and escalation rules.
+
+### 3.3 User Management
+- Add or remove employees.
+- Assign roles (Employee, Manager, Admin).
+- Configure access permissions based on roles.
+
+### 3.4 Notifications & Alerts Management
+- Configure system-wide alerts for deadlines, approvals, and escalations.
+
+### 3.5 Reporting & Insights
+- Access real-time reports from actual work activity.
+- Export reports in CSV or PDF format for audits or meetings.
+
+**Setup Flow for Admins**
+1. Create organizational structure and define roles.
+2. Configure policies and workflows.
+3. Monitor system health and generate reports.
+
+---
+
+## 4️⃣ Tips for a Smooth Start
+- Check notifications regularly to avoid overdue tasks.
+- Review roles and permissions to ensure accurate access.
+- Use demo login (if available) to explore features before full deployment.
