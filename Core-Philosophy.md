@@ -74,6 +74,8 @@ Every task has a **clear owner and responsibility**.
 If something requires repeated explanation,
 **the system — not people — should improve.**
 
+---
+
 ## Quick Links to Key Pages
 
 * [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
