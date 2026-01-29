@@ -1,4 +1,4 @@
-# EMP Wiki – Contact / Community / Contribution Guide 
+# Contact / Community 
 
 ## Introduction
 
@@ -9,11 +9,8 @@ This page guides users, developers, and contributors on how to get in touch with
 ## 1. Contact Information
 
 * **Support Email:** [[tech@sohub.com.bd](mailto:tech@sohub.com.bd)](mailto:tech@sohub.com.bd)
-* **Help Desk:** help.sohub.com.bd
 * **Phone:** +88 09678 076482 (Office Hours: 10 AM – 6.30 PM, BST)
-* **Social Media:**
 
-  * Facebook: [https://www.facebook.com/sohub](https://www.facebook.com/sohub)
 
 ### Support Guidelines
 
@@ -78,11 +75,11 @@ This page guides users, developers, and contributors on how to get in touch with
 
 ## Quick Links to Key Pages
 
-* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
-* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
-* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
-* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
+* [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)](Contact)
