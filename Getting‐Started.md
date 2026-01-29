@@ -1,4 +1,4 @@
-# EMP Wiki – Getting Started
+# Getting Started
 
 ## Introduction
 Welcome to **EMP (Employee Max Portal)**. This guide helps new users, managers, and admins quickly start using EMP. EMP is designed to reduce manual follow-ups, provide clarity on tasks, and enable outcome-driven performance.
