@@ -38,41 +38,6 @@ This page guides users, developers, and contributors on how to get in touch with
 
 ---
 
-## 3. Contribution Guide (EMP Open Source)
-
-### Getting Started
-
-1. Fork the EMP repository on GitHub.
-2. Clone your fork locally.
-3. Create a new feature branch:
-
-   ```bash
-   git checkout -b feature/my-new-feature
-   ```
-4. Make your changes following coding guidelines.
-5. Run tests locally to ensure stability.
-6. Commit and push changes to your fork.
-7. Submit a pull request (PR) to the main repository.
-
-### Coding Guidelines
-
-* Follow consistent code style for frontend and backend.
-* Write clear commit messages.
-* Add comments for new features or complex logic.
-* Ensure backward compatibility and test coverage.
-
-### Documentation
-
-* Update README and Wiki pages for any new feature or change.
-* Include usage examples, screenshots, or video demos if needed.
-
-### Review & Approval
-
-* PRs are reviewed by maintainers for quality, correctness, and alignment with EMP philosophy.
-* Once approved, changes are merged into the main repository.
-
----
-
 ## Quick Links to Key Pages
 
 * [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
