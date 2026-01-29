@@ -56,5 +56,4 @@ cd emp-opensource
 bash```
 composer install
 3. Configure the database:
-```bash
 cp application/config/database.php.example application/config/database.php
