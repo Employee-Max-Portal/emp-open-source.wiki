@@ -8,4 +8,4 @@
 - [System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)
 - [Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)
 - [FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)
-- [Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)
+- [Contact Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Guide)
