@@ -40,6 +40,7 @@ This page guides users, developers, and contributors on how to get in touch with
 
 ## Quick Links to Key Pages
 
+* [[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)](Home)
 * [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
 * [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
 * [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
