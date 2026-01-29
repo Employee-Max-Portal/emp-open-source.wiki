@@ -8,12 +8,11 @@ This page guides users, developers, and contributors on how to get in touch with
 
 ## 1. Contact Information
 
-* **Support Email:** [[support@sohub.com.bd](mailto:support@sohub.com.bd)](mailto:support@sohub.com.bd)
+* **Support Email:** [[tech@sohub.com.bd](mailto:tech@sohub.com.bd)](mailto:tech@sohub.com.bd)
 * **Help Desk:** help.sohub.com.bd
-* **Phone:** +880 1234 567890 (Office Hours: 9 AM – 6 PM, BST)
+* **Phone:** +88 09678 076482 (Office Hours: 10 AM – 6.30 PM, BST)
 * **Social Media:**
 
-  * LinkedIn: [https://www.linkedin.com/company/sohub](https://www.linkedin.com/company/sohub)
   * Facebook: [https://www.facebook.com/sohub](https://www.facebook.com/sohub)
 
 ### Support Guidelines
@@ -31,8 +30,7 @@ This page guides users, developers, and contributors on how to get in touch with
 * Participate in discussions, ask questions, and share feedback.
 * Platforms:
 
-  * [[LinkedIn Group](https://www.linkedin.com/groups/sohub-emp)](https://www.linkedin.com/groups/sohub-emp)
-  * [[Facebook Community](https://www.facebook.com/groups/sohub-emp)](https://www.facebook.com/groups/sohub-emp)
+  * [[Facebook Community](https://www.facebook.com/groups/1381078433708350)](https://www.facebook.com/groups/1381078433708350)
 * Engage respectfully and follow community guidelines.
 
 ### Benefits of Community Participation
