@@ -1,4 +1,4 @@
-# EMP (Employee Max Portal) – FAQs
+# FAQs (Frequently Asked Questions)
 
 ## General Questions
 
@@ -96,6 +96,18 @@
 
 - Check permissions: Ensure your role allows access to the feature.
 - Verify system status: Confirm APIs, database, and notifications are running; review logs if self-hosted.
-- Keep tools updated: Use the latest browser or mobile app version.
-- Consult resources: Refer to the Wiki or SOPs before reporting issues.
 - Contact support: Reach out to your Admin or IT if the problem persists.
+
+---
+
+## Quick Links to Key Pages
+
+* [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)](Contact)
+
