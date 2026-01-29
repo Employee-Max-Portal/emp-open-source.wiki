@@ -1,4 +1,4 @@
-# EMP Wiki – System Architecture & Developer Guide
+# System Architecture & Developer Guide
 
 ## Introduction
 This guide provides a comprehensive overview of EMP's system architecture and developer instructions for setup, integration, and contributions. It is intended for developers, IT admins, and technical stakeholders.
@@ -167,16 +167,13 @@ To ensure secure and predictable deployments:
 
 ---
 
-## 5️⃣ Open Source Contribution
+## Quick Links to Key Pages
 
-To contribute to EMP:
-
-1. Fork the repository
-2. Create a feature branch
-3. Follow **PSR-2 coding standards**
-4. Run unit tests for new features or bug fixes
-5. Use CodeIgniter migrations (`php spark migrate`) and seeders
-6. Submit pull requests with updated documentation
-
-> Clear and updated documentation in both **README** and **Wiki** is required for all contributions.
-
+* [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
+* [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
+* [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
+* [[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)](Roles-and-Permissions)
+* [[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
+* [[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
+* [[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)](FAQ)
+* [[Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)](Contact)
