@@ -71,8 +71,8 @@ Every task has a **clear owner and responsibility**.
 
 ## Final Thought
 
-If something requires repeated explanation,  
-**The system — not people — should improve.**
+**If something requires repeated explanation,  **
+****the system — not people — should improve.****
 ---
 
 ## Quick Links to Key Pages
