@@ -53,7 +53,7 @@ Automatically generates dashboards and analytical reports from real-time executi
 git clone https://github.com/yourusername/emp-opensource.git
 cd emp-opensource
 2. Install backend dependencies using Composer:
-```bash
+bash```
 composer install
 3. Configure the database:
 ```bash
