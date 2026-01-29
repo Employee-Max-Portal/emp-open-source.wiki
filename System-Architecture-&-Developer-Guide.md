@@ -62,17 +62,29 @@ composer install
 ```
 
 3.Configure database:
+
+```bash
 cp application/config/database.php.example application/config/database.php
+```
 
 4.Import initial database schema:
+
+```bash
 mysql -u username -p database_name < sql/emp.sql
+```
 
 5.Configure system and permissions:
+
+```bash
 cp application/config/config.php.example application/config/config.php
 chmod -R 755 uploads/ application/logs/
+```
 
 6.Start local development server:
+
+```bash
 php spark serve
+```
 
 ## 2️⃣ Development Workflow
 
@@ -98,7 +110,9 @@ EMP uses multiple testing layers to ensure system reliability and correctness.
 
 - **Backend**  
  PHPUnit for CodeIgniter models and controllers
+```bash
 php vendor/bin/phpunit
+```
 
 - **Integration Tests**  
   Validate API endpoints, module interactions, and complete workflows.
