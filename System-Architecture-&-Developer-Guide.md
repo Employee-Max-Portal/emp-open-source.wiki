@@ -52,3 +52,7 @@ Automatically generates dashboards and analytical reports from real-time executi
 ```bash
 git clone https://github.com/yourusername/emp-opensource.git
 cd emp-opensource
+2. Install backend dependencies using Composer:
+composer install
+3. Configure the database:
+cp application/config/database.php.example application/config/database.php
