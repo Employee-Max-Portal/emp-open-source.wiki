@@ -1,100 +1,54 @@
-# EMP Wiki – System Architecture & Developer Guide 
+# EMP Wiki – System Architecture & Developer Guide
 
 ## Introduction
+This guide provides a comprehensive overview of EMP's system architecture and developer instructions for setup, integration, deployment, and open source contribution. It is intended for developers, IT administrators, and technical stakeholders.
 
-This guide provides an overview of **EMP's system architecture** and developer-oriented guidance for setup, integration, and contributions. It is intended for developers, IT admins, and technical stakeholders.
+EMP is a modular, system-first **Business Operating System** designed to streamline execution, reduce manual effort, and enforce accountability across organizations.
+
+### Core Modules
+- Work & Execution  
+- Goals & Performance  
+- People & HR  
+- Payroll & Finance  
+- Operations & Compliance  
+- Delivery & Execution Control (RDC)  
+
+The architecture prioritizes scalability, maintainability, security, and predictable operations.
 
 ---
 
-## 1. System Overview
-
-* EMP is designed as a **modular, system-first Business Operating System**.
-* Supports core modules: Work & Execution, Goals & Performance, People & HR, Payroll & Finance, Operations & Compliance, RDC.
-* Architecture emphasizes **scalability, maintainability, and security**.
+## 1️⃣ System Overview
 
 ### 1.1 Architecture Components
 
-* **Frontend:** Web interface built with modern frameworks (React / Vue) for dashboard, forms, and notifications.
-* **Backend:** RESTful API layer for handling tasks, users, workflows, and reporting.
-* **Database:** Relational database (PostgreSQL/MySQL) to store users, tasks, HR, payroll, and audit logs.
-* **Notification Service:** Handles email, in-app, and push notifications.
-* **Reporting Engine:** Generates automatic reports from real work activity.
-* **Authentication & Authorization:** Role-based access control (RBAC) with secure login and permissions management.
+**Core Engine**  
+CodeIgniter 3.x MVC framework with PHP 8+ managing backend business logic and RESTful APIs.
+
+**Data Layer**  
+MySQL 5.7+ relational database storing users, tasks, HR records, payroll, notifications, reports, and audit logs.
+
+**Presentation Layer**  
+CodeIgniter Views combined with Bootstrap 4 to render responsive dashboards, forms, and reports.
+
+**Integration Layer**  
+REST APIs for mobile applications and third-party integrations using JWT-based authentication.
+
+**Security Layer**  
+Role-Based Access Control (RBAC), CSRF protection, XSS filtering, strict input validation, secure file uploads, and comprehensive audit logging.
+
+**Notification Service**  
+Email delivery via PHPMailer and in-app notifications. Optional integrations with Firebase Cloud Messaging (FCM) or Telegram.
+
+**Reporting Engine**  
+Automatically generates dashboards and analytical reports from real-time execution data.
 
 ---
 
-## 2. Developer Setup & Environment
+## 2️⃣ Developer Setup & Environment
 
-### 2.1 Local Setup
+### 2.1 Local Development Setup
 
-1. Clone EMP repository from GitHub.
-2. Install dependencies using package manager (npm, yarn, or pip if backend uses Python).
-3. Configure environment variables for database, API keys, and notification service.
-4. Run migration scripts to initialize the database.
-5. Start development server.
-
-### 2.2 Development Branching Strategy
-
-* **Main / Production branch:** Stable releases
-* **Develop branch:** Active development and integration
-* **Feature branches:** Individual module/features development
-* Merge via pull requests with code review and testing
-
-### 2.3 Testing
-
-* Unit tests for backend and frontend
-* Integration tests for API and workflows
-* User Acceptance Testing (UAT) environment for real workflow simulation
-
----
-
-## 3. Module Interaction
-
-* Frontend communicates with backend via RESTful APIs.
-* Backend interacts with database and notification service.
-* Each module publishes events for reporting engine.
-* Authentication and role permissions enforced at API layer.
-
-### Example Workflow
-
-1. Task assigned → backend records assignment.
-2. Notification service sends alert to employee.
-3. Employee updates task → backend logs status.
-4. Reporting engine generates updated progress metrics.
-5. Manager views dashboard → data fetched via API.
-
----
-
-## 4. Open Source Contributions
-
-* EMP Open Source is hosted on GitHub for community contributions.
-* Steps to contribute:
-
-  1. Fork the repository
-  2. Create a feature branch
-  3. Implement changes following coding guidelines
-  4. Run local tests
-  5. Submit pull request for review
-* Clear documentation in README and Wiki is required for each contribution.
-
----
-
-## 5. Deployment Guidelines
-
-* Separate environments: Development, Staging, Production
-* Backup database regularly
-* Monitor logs and error reporting
-* Use CI/CD pipelines for automated deployment
-* Security best practices: HTTPS, RBAC, input validation, and audit logging
-
----
-
-## Quick Links to Key Pages
-
-* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
-* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
-* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
+1. Clone the EMP Open Source repository:
+```bash
+git clone https://github.com/yourusername/emp-opensource.git
+cd emp-opensource
