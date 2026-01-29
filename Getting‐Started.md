@@ -105,6 +105,7 @@ Admins configure EMP to ensure smooth execution and system integrity.
 
 ## Quick Links to Key Pages
 
+* [[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)](Home)
 * [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
 * [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
 * [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
@@ -113,4 +114,3 @@ Admins configure EMP to ensure smooth execution and system integrity.
 * [[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
 * [[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)](FAQ)
 * [[Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)](Contact)
-
