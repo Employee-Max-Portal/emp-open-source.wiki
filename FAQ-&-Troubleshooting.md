@@ -1,109 +1,101 @@
-# EMP Wiki – FAQ & Troubleshooting 
+# EMP (Employee Max Portal) – FAQs
 
-## Introduction
+## General Questions
 
-This page provides answers to frequently asked questions and guidance on troubleshooting common issues while using EMP.
+### Q1: What is EMP?
+**A:** EMP (Employee Max Portal) automates HR and operational processes, helping organizations manage employees, attendance, leave, payroll, and tasks efficiently.
 
----
+### Q2: Who can use EMP?
+**A:** EMP is designed for organizations of all sizes. Admins, HR personnel, and employees can use it according to their roles and permissions.
 
-## Frequently Asked Questions (FAQ)
+### Q3: Is EMP self-hosted or cloud-based?
+**A:** EMP offers a self-hosted version for organizations that prefer full control over their data. A cloud-hosted version may also be available for quick setup.
 
-### 1. What is EMP?
+### Q4: What core functions does EMP support?
+**A:** EMP includes:
+- Employee management (profiles, roles, departments)
+- Attendance tracking and leave management
+- Payroll management
+- To-dos, tasks, and project tracking
+- Reports and analytics
+- Notifications and workflow automation
 
-EMP is a Business Operating System designed to shift operational responsibility from humans to systems, enabling clarity, accountability, and scalable execution.
+### Q5: Can EMP integrate with other systems?
+**A:** Yes. EMP is designed with modularity in mind and can integrate with communication tools, payroll systems, or custom APIs (REST or GraphQL) as needed.
 
-### 2. Who should use EMP?
-
-* Employees to manage tasks and track goals
-* Managers to monitor team performance and approvals
-* Admins/HR to configure workflows, roles, and policies
-
-### 3. How do I reset my password?
-
-* Click the 'Forgot Password' link on login page.
-* Enter your registered email.
-* Follow the instructions sent to your email to reset password.
-
-### 4. How can I track my task progress?
-
-* Navigate to the **Tasks** section on the dashboard.
-* Update task status: Pending → In Progress → Completed.
-* System generates automated progress reports.
-
-### 5. How do I submit leave requests?
-
-* Go to **Leave/Attendance** section.
-* Fill out leave request form and submit.
-* Await manager approval, which will be notified automatically.
-
-### 6. How can I access reports?
-
-* Navigate to **Reports & Insights**.
-* Select desired module and time range.
-* Download or view reports in CSV/PDF formats.
-
-### 7. What is the difference between EMP Open Source and EMP Cloud?
-
-* Open Source: Self-hosted, single-tenant, customizable, free.
-* Cloud: Managed, multi-tenant, subscription-based, advanced features.
-* For full comparison, refer to [[Open Source vs EMP Cloud](https://chatgpt.com/c/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud).
+### Q6: Does EMP support mobile access?
+**A:** EMP is accessible via web browsers on desktops and mobile devices. Mobile apps may be available depending on your deployment.
 
 ---
 
-## Troubleshooting Common Issues
+## Account & Access
 
-### 1. Page not loading or 'Unable to load'
+### Q7: How do I create an EMP account?
+**A:** Admins can create employee accounts via the EMP admin panel. Employees will receive login credentials via email.
 
-* Ensure the wiki page exists with the correct name.
-* Check sidebar or internal links for correct Markdown format:
+### Q8: What if I forget my password?
+**A:** Use the **"Forgot Password"** option on the login page. You will receive instructions to reset your password via email.
 
-  ```markdown
-  [Getting Started](Getting-Started)
-  ```
-* Clear browser cache or try a different browser.
-
-### 2. Notifications not received
-
-* Verify notification settings in user profile.
-* Check spam/junk folder for email notifications.
-* Ensure backend notification service is running (for self-hosted setup).
-
-### 3. Task updates not reflecting
-
-* Ensure the user has correct role permissions.
-* Check if backend services and database are functioning.
-* Refresh the dashboard after updating task status.
-
-### 4. Error during login
-
-* Confirm username/email and password.
-* Check account is active and not locked.
-* Reset password if necessary.
-
-### 5. Reporting errors
-
-* Verify data input is correct and complete.
-* Ensure reporting engine service is running.
-* Contact Admin if problem persists.
+### Q9: Can I change my role or permissions?
+**A:** Only admins can modify roles and permissions. Employees should contact their admin for any changes.
 
 ---
 
-## Tips for Troubleshooting
+## Attendance, Leave & Tasks
 
-* Always check user permissions first.
-* Confirm system services (API, Database, Notification) are running.
-* Review logs for errors if self-hosted.
-* Consult this Wiki for standard operating procedures before raising issues.
+### Q10: How do I submit a leave request?
+**A:** Navigate to the Leave module, select the leave type, choose dates, and submit. Your manager will approve or reject it.
+
+### Q11: How do I track my tasks or to-dos?
+**A:** Access the To-do/Tasks section to view pending, in-progress, or completed tasks. You can also add notes or mark progress.
+
+### Q12: How does attendance tracking work?
+**A:** Attendance can be recorded through manual check-in/check-out, device-based systems, or integrations such as biometric or access control devices, depending on the organization’s configuration.
 
 ---
 
-## Quick Links to Key Pages
+## Security, Data & System
 
-* [[Core Philosophy & WHY](https://github.com/ryuk31435/EMP/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/ryuk31435/EMP/wiki/Getting%E2%80%90Started)](Getting-Started)
-* [[Features](https://github.com/ryuk31435/EMP/wiki/Features)](Features)
-* [[Roles & Permissions](https://github.com/ryuk31435/EMP/wiki/Roles-&-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://github.com/ryuk31435/EMP/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://github.com/ryuk31435/EMP/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/ryuk31435/EMP/wiki/FAQ-&-Troubleshooting)](FAQ)
-* [[Contact / Contribution Guide](https://github.com/ryuk31435/EMP/wiki/Contact---Community---Contribution-Guide)](Contact)
+### Q13: Who do I contact for help or support?
+**A:** For technical issues, contact your organization’s EMP admin or IT team. For guidance on using EMP features, consult the EMP wiki or help documentation.
+
+### Q14: Is my data safe in EMP?
+**A:** Yes. EMP follows strict security protocols, including role-based access, encrypted storage, and optional self-hosted deployment for maximum control.
+
+### Q15: Can data be exported?
+**A:** Admins can export reports, employee data, and task logs as CSV or PDF files for record-keeping.
+
+### Q16: Can EMP handle multiple locations or branches?
+**A:** Yes, EMP supports multi-branch setups with location-specific management and reporting.
+
+### Q17: How often is EMP updated?
+**A:** Updates are rolled out periodically to improve features, security, and user experience. Admins are notified before updates in self-hosted setups.
+
+---
+
+## Troubleshooting & Clarifications
+
+### Q18: Why can’t I see a report?
+- Your role may not have permission to access certain reports.
+- The report may be restricted based on project or department-level settings.
+
+### Q19: Why is a task stuck?
+- The approval step may not be completed; some workflows require approval before tasks can move forward.
+- There may be dependency issues — ensure that all prerequisite tasks are completed.
+
+### Q20: What is the difference between EMP Open Source and EMP Cloud?
+- **EMP Open Source:** Self-hosted, customizable, and free.
+- **EMP Cloud:** Managed, subscription-based, and multi-tenant.
+
+### Q21: How is performance measured?
+- By outcomes and task completion — key factors include task completion, quality, contribution, and consistency.
+
+---
+
+## Quick Troubleshooting Tips
+
+- Check permissions: Ensure your role allows access to the feature.
+- Verify system status: Confirm APIs, database, and notifications are running; review logs if self-hosted.
+- Keep tools updated: Use the latest browser or mobile app version.
+- Consult resources: Refer to the Wiki or SOPs before reporting issues.
+- Contact support: Reach out to your Admin or IT if the problem persists.
