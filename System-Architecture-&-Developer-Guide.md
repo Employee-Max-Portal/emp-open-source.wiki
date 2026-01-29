@@ -1,7 +1,7 @@
 # EMP Wiki – System Architecture & Developer Guide
 
 ## Introduction
-This guide provides a comprehensive overview of EMP's system architecture and developer instructions for setup, integration, deployment, and open source contribution. It is intended for developers, IT administrators, and technical stakeholders.
+This guide provides a comprehensive overview of EMP's system architecture and developer instructions for setup, integration, and contributions. It is intended for developers, IT admins, and technical stakeholders.
 
 EMP is a modular, system-first **Business Operating System** designed to streamline execution, reduce manual effort, and enforce accountability across organizations.
 
@@ -13,7 +13,7 @@ EMP is a modular, system-first **Business Operating System** designed to streaml
 - Operations & Compliance  
 - Delivery & Execution Control (RDC)  
 
-The architecture prioritizes scalability, maintainability, security, and predictable operations.
+The architecture emphasizes **scalability, maintainability, security, and predictable operations**.
 
 ---
 
@@ -22,38 +22,141 @@ The architecture prioritizes scalability, maintainability, security, and predict
 ### 1.1 Architecture Components
 
 **Core Engine**  
-CodeIgniter 3.x MVC framework with PHP 8+ managing backend business logic and RESTful APIs.
+CodeIgniter 3.x MVC framework with PHP 8+ handling backend logic and RESTful APIs.
 
 **Data Layer**  
-MySQL 5.7+ relational database storing users, tasks, HR records, payroll, notifications, reports, and audit logs.
+MySQL 5.7+ relational database storing users, tasks, HR records, payroll, notifications, and audit logs.
 
 **Presentation Layer**  
-CodeIgniter Views combined with Bootstrap 4 to render responsive dashboards, forms, and reports.
+CodeIgniter Views with Bootstrap 4 for responsive dashboards, forms, and reports.
 
 **Integration Layer**  
-REST APIs for mobile applications and third-party integrations using JWT-based authentication.
+REST APIs for mobile apps and third-party connectors using JWT-based authentication.
 
 **Security Layer**  
-Role-Based Access Control (RBAC), CSRF protection, XSS filtering, strict input validation, secure file uploads, and comprehensive audit logging.
+Role-Based Access Control (RBAC), CSRF protection, XSS filtering, input validation, secure file uploads, and audit logging.
 
 **Notification Service**  
-Email delivery via PHPMailer and in-app notifications. Optional integrations with Firebase Cloud Messaging (FCM) or Telegram.
+Email notifications using PHPMailer and in-app alerts. Optional integration with FCM or Telegram.
 
 **Reporting Engine**  
-Automatically generates dashboards and analytical reports from real-time execution data.
+Automatic dashboards and reports generated from real-time execution data.
 
 ---
 
 ## 2️⃣ Developer Setup & Environment
 
-### 2.1 Local Development Setup
+### 2.1 Local Setup
 
-1. Clone the EMP Open Source repository:
-```bash
+1. Clone the EMP repository:
 git clone https://github.com/yourusername/emp-opensource.git
 cd emp-opensource
-2. Install backend dependencies using Composer:
-bash```
+
+2.Install backend dependencies:
 composer install
-3. Configure the database:
+
+3.Configure database:
 cp application/config/database.php.example application/config/database.php
+
+4.Import initial database schema:
+mysql -u username -p database_name < sql/emp.sql
+
+5.Configure system and permissions:
+cp application/config/config.php.example application/config/config.php
+chmod -R 755 uploads/ application/logs/
+
+6.Start local development server:
+php spark serve
+
+## 2️⃣ Development Workflow
+
+EMP follows a structured development workflow to maintain stability, quality, and scalability.
+
+- **Main / Production**  
+  Contains stable and production-ready releases only.
+
+- **Develop Branch**  
+  Used for active development and system-wide integration.
+
+- **Feature Branches**  
+  Created for module-specific features and enhancements.
+
+- **Merge Process**  
+  All changes are merged via pull requests with mandatory code review and testing.
+
+---
+
+## 2️⃣ Testing
+
+EMP uses multiple testing layers to ensure system reliability and correctness.
+
+- **Backend**  
+ PHPUnit for CodeIgniter models and controllers
+php vendor/bin/phpunit
+
+- **Integration Tests**  
+  Validate API endpoints, module interactions, and complete workflows.
+
+- **User Acceptance Testing (UAT)**  
+  Performed in a sandbox environment simulating real-world organizational usage.
+
+---
+
+## 3️⃣ Module Interaction
+
+EMP follows the standard **CodeIgniter MVC architecture**:
+
+1. **Controller**  
+   Handles incoming requests from frontend or APIs.
+
+2. **Model**  
+   Performs database operations and business logic.
+
+3. **View / Response**  
+   Returns HTML views or JSON responses to the frontend.
+
+4. **Notification Service**  
+   Sends alerts via email or in-app notifications.
+
+5. **Reporting Engine**  
+   Consumes system events to generate dashboards and analytics.
+
+6. **RBAC (Role-Based Access Control)**  
+   Ensures users access only permitted modules and data.
+
+### Example Workflow
+
+- Task assigned → Stored in MySQL via backend
+- Notification sent to employee
+- Employee updates task → Status logged
+- Reporting engine updates dashboards
+- Manager views updated metrics via frontend
+
+---
+
+## 4️⃣ Deployment Guidelines
+
+To ensure secure and predictable deployments:
+
+- Separate environments: **Development**, **Staging**, **Production**
+- Apache or Nginx with PHP 8+
+- Enable OPcache for performance optimization
+- Proper permissions for the `writable/` folder in CodeIgniter
+- Regular MySQL database backups
+- Enforce HTTPS, RBAC, input validation, and audit logging
+
+---
+
+## 5️⃣ Open Source Contribution
+
+To contribute to EMP:
+
+1. Fork the repository
+2. Create a feature branch
+3. Follow **PSR-2 coding standards**
+4. Run unit tests for new features or bug fixes
+5. Use CodeIgniter migrations (`php spark migrate`) and seeders
+6. Submit pull requests with updated documentation
+
+> Clear and updated documentation in both **README** and **Wiki** is required for all contributions.
+
