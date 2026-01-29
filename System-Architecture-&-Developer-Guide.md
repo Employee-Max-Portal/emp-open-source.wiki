@@ -49,11 +49,17 @@ Automatic dashboards and reports generated from real-time execution data.
 ### 2.1 Local Setup
 
 1. Clone the EMP repository:
+
+```bash
 git clone https://github.com/yourusername/emp-opensource.git
 cd emp-opensource
+```
 
 2.Install backend dependencies:
+
+```bash
 composer install
+```
 
 3.Configure database:
 cp application/config/database.php.example application/config/database.php
