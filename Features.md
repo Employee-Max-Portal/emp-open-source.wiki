@@ -1,4 +1,4 @@
-# EMP Wiki – Features 
+# Features 
 
 EMP offers a range of modules to support work execution, performance tracking, HR operations, payroll, compliance, and delivery control. Each module is detailed below with step-by-step usage, roles, and best practices.
 
