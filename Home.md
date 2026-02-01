@@ -30,6 +30,35 @@ EMP was built to:
 - ✅ Make work flow naturally without chasing or guessing  
 
 EMP is not for monitoring people — it **changes the system**, not the people. When systems are clear, ordinary teams achieve extraordinary results.  
+## Discipline & EMP’s Purpose
+
+Discipline is not pressure — it means:
+
+- ✅ Clear ownership  
+- ✅ Clear deadlines  
+- ✅ Clear visibility  
+
+When things are clear:
+
+- Less tension  
+- Less confusion  
+- Less conflict  
+
+**Discipline creates calm.**  
+
+### EMP Was Built To
+
+- Remove ambiguity  
+- Replace memory with structure  
+- Protect motivated people from chaos  
+
+### EMP Ensures
+
+- Every task has an owner ✅  
+- Every owner has a deadline ✅  
+- Everything is visible ✅  
+
+No guessing. No chasing. No drama.
 
 ## Open Source & Built for Bangladesh
 
