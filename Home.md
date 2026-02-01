@@ -30,7 +30,7 @@ EMP was built to:
 - ✅ Make work flow naturally without chasing or guessing  
 
 EMP is not for monitoring people — it **changes the system**, not the people. When systems are clear, ordinary teams achieve extraordinary results.  
-## Discipline & EMP’s Purpose
+## Discipline
 
 Discipline is not pressure — it means:
 
