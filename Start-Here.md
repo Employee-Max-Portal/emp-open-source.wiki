@@ -1,4 +1,4 @@
-# START HERE – How to Use EMP (Bangladesh-Friendly Guide)
+# START HERE – How to Use EMP 
 
 Welcome to **EMP (Employee Max Portal)**.
 
@@ -9,7 +9,7 @@ If work is happening outside the system, EMP cannot protect you.
 
 ---
 
-## 1️⃣ What Problem EMP Solves (Bangladesh Context)
+## 1️⃣ What Problem EMP Solves 
 
 Most organizations in Bangladesh fail at execution not because of lack of effort, but because:
 
@@ -23,7 +23,7 @@ EMP fixes this by making the **system responsible for remembering, tracking, and
 
 ---
 
-## 2️⃣ The 7 Rules of EMP (Non-Negotiable)
+## 2️⃣ The 7 Rules of EMP 
 
 1. **No owner = No task**
 2. **No deadline = No priority**
