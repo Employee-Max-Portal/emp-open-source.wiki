@@ -101,12 +101,14 @@ EMP assigns **roles and permissions** to ensure that each user has the correct a
 
 ## Quick Links to Key Pages
 
-* [[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)](Home)
-* [[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)](Core-Philosophy)
-* [[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)](Getting-Started)
-* [[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)](Features)
-* [[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)](Roles-and-Permissions)
-* [[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)](System-Architecture)
-* [[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)](Open-Source-vs-EMP-Cloud)
-* [[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)](FAQ)
-* [[Contact / Contribution Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community---Contribution-Guide)](Contact)
+- [Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)
+- [Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)
+- [Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)
+- [Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)
+- [Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)
+- [Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)
+- [System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)
+- [Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)
+- [FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)
+- [Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)
+- [Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)
