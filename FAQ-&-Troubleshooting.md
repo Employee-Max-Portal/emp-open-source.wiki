@@ -1,79 +1,66 @@
 # ❓ FAQ & Troubleshooting
-> **"Quick answers to common questions and technical guidance to keep your operations running smoothly."**
+> **"Clear answers to common operational and technical questions."**
 
-Welcome to the EMP Knowledge Base. Here you will find answers to frequently asked questions about the system, security, and day-to-day operations.
+### 🌐 General Questions
 
----
+**Q1: What is EMP?**
+EMP is a **Business Operating System** that transfers operational responsibility from people to systems. It is designed to drive clarity and accountability.
 
-## 🌐 1. General Questions
+**Q2: Who is EMP designed for?**
+It is for organizations that want to eliminate micromanagement. Whether you are a small team or a multi-branch enterprise, EMP provides a single source of truth.
 
-* **What is EMP?** EMP (Employee Max Portal) is a Business Operating System that automates HR and operations, focusing on task execution, payroll, and accountability.
-* **Who can use EMP?** Designed for organizations of all sizes—from small startups to multi-branch enterprises.
-* **Self-hosted or Cloud?** Both. You can host it yourself for total control or use our managed Cloud service for a hassle-free experience.
-* **Mobile Support?** EMP is fully responsive on all web browsers. Mobile apps are available depending on your specific deployment.
+**Q3: Is EMP a Cloud or Self-hosted system?**
+EMP offers both. **EMP Open Source** is for self-hosted, single-tenant control. **EMP Cloud** is a managed service by SOHUB for those who want a zero-maintenance experience.
 
----
-
-## 🔐 2. Account & Access
-
-* **How to create an account?** Accounts are created by Admins via the HR panel. Once created, you will receive login credentials via email.
-* **Forgot Password?** Use the **"Forgot Password"** link on the login page to receive reset instructions.
-* **Can I change my role?** Role modifications are strictly handled by Admins. Please contact your IT or HR department.
+**Q4: Can EMP integrate with other tools?**
+Yes. EMP’s modular architecture and REST APIs allow integration with communication tools, hardware (biometrics), and custom third-party applications.
 
 ---
 
-## 📅 3. Attendance, Leave & Tasks
+### 🔑 Account & Access
 
-* **Submitting Leave**: Navigate to the **Leave Module**, select dates and type, then submit for manager approval.
-* **Tracking Tasks**: Use the **Tasks/To-do** section to update your progress (Pending → In Progress → Done).
-* **Attendance Tracking**: Supports QR-based check-ins, manual logs, or biometric device integrations depending on your setup.
+**Q5: How are user accounts created?**
+Accounts are created by Admins via the Governance panel. Once created, the system generates credentials for the user.
 
----
+**Q6: What happens if a password is forgotten?**
+The user can trigger the **"Forgot Password"** flow from the login screen. The system will send reset instructions to their registered email.
 
-## 🛡️ 4. Security & Data Management
-
-* **Is my data safe?** Yes. We use role-based access control (RBAC), encrypted storage, and follow strict security protocols.
-* **Data Export**: Admins can export any report (Tasks, Payroll, Employees) as **CSV** or **PDF**.
-* **Multi-branch Support**: Yes, EMP is built to handle multiple locations with centralized reporting.
+**Q7: Can a user change their own Role?**
+No. Roles define accountability and can only be modified by a System Admin or authorized HR manager.
 
 ---
 
-## 🛠️ 5. Troubleshooting (Common Issues)
+### 📏 Workflow & Execution
 
-| Problem | Potential Solution |
-| :--- | :--- |
-| **Cannot see a report** | Check if your Role has permission for that specific module. |
-| **Task is stuck** | Ensure all prerequisite tasks are done and the approval step is completed. |
-| **Login fails** | Verify your URL and credentials; ensure your account isn't deactivated. |
-| **Notifications not received** | Check your Notification Settings and ensure the system's SMTP/Email service is active. |
+**Q8: How do I submit a leave request?**
+Navigate to the **Leave Module**, select your dates, and submit. The system then alerts the designated manager for approval based on the organization’s hierarchy.
 
----
+**Q9: How is performance measured in EMP?**
+Performance is objective. It is measured by task completion rates, adherence to deadlines (RDC), and consistency in updating the system.
 
-## 💡 Quick Troubleshooting Tips
-* ✅ **Permissions**: Ensure your role allows access to the feature.
-* ✅ **Logs**: If self-hosted, review the system logs in the `writable/logs` folder.
-* ✅ **Sync**: Refresh your browser to ensure you are viewing real-time dashboard data.
+**Q10: Why can’t I see a specific report?**
+Visibility is tied to Responsibility. If your role does not have ownership of a specific department or module, the data remains invisible to ensure security and focus.
 
 ---
 
-## 🔗 Quick Navigation
+### 🛠️ Troubleshooting
 
-### 🚀 Getting Started
-* 🏁 **[Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)**
-* 🏠 **[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)**
-* ⚙️ **[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)**
+**Q11: Why is a task "Stuck" or not moving forward?**
+Check if a prerequisite task is incomplete or if an approval is pending. EMP enforces a logical sequence; you cannot skip steps in a workflow.
 
-### 🧠 Knowledge Base
-* 🧠 **[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)**
-* 🛠️ **[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)**
-* 🔐 **[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)**
-* ❓ **[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)**
+**Q12: Why am I not receiving system alerts?**
+Ensure your email/Telegram settings are correctly mapped in your profile. If self-hosted, the Admin should verify the SMTP or Gateway configuration.
 
-### 🛠️ Developer & Community
-* 🏗️ **[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)**
-* ☁️ **[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)**
-* 👥 **[Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)**
-* 🤝 **[Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)**
+**Q13: Does the system work on mobile?**
+Yes. EMP is fully responsive on all modern web browsers. For advanced field operations, specific Android APKs are available.
 
 ---
-**Developed with ❤️ by [SOHUB (Solution Hub Technologies)](https://sohub.com.bd/)**
+
+### 🤝 Support
+If your issue is not listed here:
+* **Community Support:** Visit [GitHub Discussions](https://github.com/Employee-Max-Portal/emp-open-source/discussions)
+* **Technical Support:** Reach out to your internal IT Admin.
+* **Enterprise Support:** Contact [SOHUB](https://sohub.com.bd/) for priority assistance.
+
+---
+**Back to** [Home](Home)
