@@ -1,48 +1,48 @@
-# System Architecture & Developer Guide
+# 🏗️ System Architecture & Developer Guide
+> **"Engineering a robust, modular, and scalable foundation for business execution."**
 
-## Introduction
-This guide provides a comprehensive overview of EMP's system architecture and developer instructions for setup, integration, and contributions. It is intended for developers, IT admins, and technical stakeholders.
-
-EMP is a modular, system-first **Business Operating System** designed to streamline execution, reduce manual effort, and enforce accountability across organizations.
-
-### Core Modules
-- Work & Execution  
-- Goals & Performance  
-- People & HR  
-- Payroll & Finance  
-- Operations & Compliance  
-- Delivery & Execution Control (RDC)  
-
-The architecture emphasizes **scalability, maintainability, security, and predictable operations**.
+This guide provides a comprehensive technical overview of EMP's architecture, designed for developers, IT admins, and technical stakeholders. EMP is built as a modular **Business Operating System** that prioritizes high performance, security, and predictable operations.
 
 ---
 
-## 1️⃣ System Overview
+## 🛠️ 1. Technical Stack Overview
 
-### 1.1 Architecture Components
+EMP leverages a proven and stable stack to ensure high availability and ease of maintenance.
 
-**Core Engine**  
-CodeIgniter 3.x MVC framework with PHP 8+ handling backend logic and RESTful APIs.
-
-**Data Layer**  
-MySQL 5.7+ relational database storing users, tasks, HR records, payroll, notifications, and audit logs.
-
-**Presentation Layer**  
-CodeIgniter Views with Bootstrap 4 for responsive dashboards, forms, and reports.
-
-**Integration Layer**  
-REST APIs for mobile apps and third-party connectors using JWT-based authentication.
-
-**Security Layer**  
-Role-Based Access Control (RBAC), CSRF protection, XSS filtering, input validation, secure file uploads, and audit logging.
-
-**Notification Service**  
-Email notifications using PHPMailer and in-app alerts. Optional integration with FCM or Telegram.
-
-**Reporting Engine**  
-Automatic dashboards and reports generated from real-time execution data.
+* **Backend Framework**: PHP 8.1+ with **CodeIgniter 3.x (MVC)**.
+* **Database**: **MySQL 5.7+ / 8.0** (Relational storage for tasks, HR, and audit logs).
+* **Frontend**: Responsive **Bootstrap 4**, jQuery, and Custom CSS for dashboards.
+* **Authentication**: Session-based for Web; **JWT (JSON Web Token)** for API-based integrations.
+* **Environment**: Optimized for Linux (Ubuntu/Debian) with Apache/Nginx.
 
 ---
+
+## 🏗️ 2. System Architecture Components
+
+EMP is architected as a series of interconnected layers to ensure scalability and security.
+
+### ⚙️ Core Engine (The Brain)
+Handles the complex business logic of the six core modules. It follows a strict **Model-View-Controller (MVC)** pattern to separate logic from presentation, ensuring that the code remains maintainable and extensible.
+
+### 📊 Data Layer (The Memory)
+A relational schema designed for speed. It stores everything from user hierarchies and encrypted payroll data to real-time notification queues and comprehensive **Audit Logs** for every action.
+
+### 🌐 Integration Layer (The Connectors)
+Provides a robust **RESTful API** ecosystem. This allows seamless connection with:
+* Mobile Applications (Android/iOS).
+* Third-party tools (via Secure Webhooks).
+* External hardware (like QR-based biometric attendance).
+
+### 🛡️ Security Layer (The Guard)
+* **RBAC**: Deeply integrated Role-Based Access Control.
+* **Sanitization**: Built-in CSRF protection, XSS filtering, and SQL injection prevention.
+* **Encryption**: Secure hashing for sensitive data like passwords and financial records.
+
+### 📢 Notification Service (The Communicator)
+A multi-channel engine supporting:
+* **Email**: SMTP-based PHPMailer integration.
+* **Instant Alerts**: Optional hooks for **FCM (Firebase)** or **Telegram** for real-time task triggers.
+
 
 ## 2️⃣ Developer Setup & Environment
 
@@ -86,97 +86,79 @@ chmod -R 755 uploads/ application/logs/
 php spark serve
 ```
 
-## 2️⃣ Development Workflow
+## 🔄 4. Development Workflow
+To maintain enterprise-grade stability, EMP follows a strict branching and merge strategy.
 
-EMP follows a structured development workflow to maintain stability, quality, and scalability.
-
-- **Main / Production**  
-  Contains stable and production-ready releases only.
-
-- **Develop Branch**  
-  Used for active development and system-wide integration.
-
-- **Feature Branches**  
-  Created for module-specific features and enhancements.
-
-- **Merge Process**  
-  All changes are merged via pull requests with mandatory code review and testing.
+* **`Main` (Production)**: Only stable, production-ready, and tagged releases.
+* **`Develop`**: The primary branch for active development and integration.
+* **`Feature/*`**: Module-specific branches (e.g., `feature/payroll-logic`).
+* **Merge Strategy**: All changes must pass through a **Pull Request (PR)** with mandatory peer review and unit testing.
 
 ---
 
-## 2️⃣ Testing
+## 🧪 5. Testing Infrastructure
+Reliability is non-negotiable in an execution system. EMP utilizes a multi-layered testing approach:
 
-EMP uses multiple testing layers to ensure system reliability and correctness.
-
-- **Backend**  
- PHPUnit for CodeIgniter models and controllers
+### ⚙️ Backend Testing
+We use **PHPUnit** to validate CodeIgniter models, controllers, and business logic.
 ```bash
+# Run backend tests
 php vendor/bin/phpunit
 ```
 
-- **Integration Tests**  
-  Validate API endpoints, module interactions, and complete workflows.
+## 🧪 2. Testing Layers
+Reliability is a core pillar of EMP. We ensure system correctness through multiple verification layers:
 
-- **User Acceptance Testing (UAT)**  
-  Performed in a sandbox environment simulating real-world organizational usage.
-
----
-
-## 3️⃣ Module Interaction
-
-EMP follows the standard **CodeIgniter MVC architecture**:
-
-1. **Controller**  
-   Handles incoming requests from frontend or APIs.
-
-2. **Model**  
-   Performs database operations and business logic.
-
-3. **View / Response**  
-   Returns HTML views or JSON responses to the frontend.
-
-4. **Notification Service**  
-   Sends alerts via email or in-app notifications.
-
-5. **Reporting Engine**  
-   Consumes system events to generate dashboards and analytics.
-
-6. **RBAC (Role-Based Access Control)**  
-   Ensures users access only permitted modules and data.
-
-### Example Workflow
-
-- Task assigned → Stored in MySQL via backend
-- Notification sent to employee
-- Employee updates task → Status logged
-- Reporting engine updates dashboards
-- Manager views updated metrics via frontend
+* **Integration Tests**: Validating RESTful API endpoints, cross-module data consistency, and end-to-end business workflows.
+* **User Acceptance Testing (UAT)**: Conducted in a isolated sandbox environment to simulate real-world organizational scenarios and edge cases.
 
 ---
 
-## 4️⃣ Deployment Guidelines
+## 🏗️ 3. Module Interaction & Logic Flow
+EMP strictly adheres to the **CodeIgniter MVC Architecture**, ensuring a clean separation of concerns:
 
-To ensure secure and predictable deployments:
+1.  **Controller**: The entry point that orchestrates incoming requests from the Web or APIs.
+2.  **Model**: The heart of the system where database operations and core business logic reside.
+3.  **View / Response**: Delivers dynamic HTML5 views for browsers or structured JSON for API clients.
+4.  **Notification Service**: An independent engine that triggers multi-channel alerts (Email/In-app).
+5.  **Reporting Engine**: Consumes system events in real-time to update analytics and dashboards.
+6.  **RBAC (Role-Based Access Control)**: A global security layer that validates permissions before any data is accessed or modified.
 
-- Separate environments: **Development**, **Staging**, **Production**
-- Apache or Nginx with PHP 8+
-- Enable OPcache for performance optimization
-- Proper permissions for the `writable/` folder in CodeIgniter
-- Regular MySQL database backups
-- Enforce HTTPS, RBAC, input validation, and audit logging
+### 📝 Example Workflow: Task Lifecycle
+> **Task Assigned** ➔ Logic processed by Backend ➔ **Stored in MySQL** ➔ Notification sent to Employee ➔ **Employee Updates Status** ➔ Activity Logged ➔ **Reporting Engine updates Dashboard** ➔ Manager views real-time metric.
 
 ---
 
-## Quick Links to Key Pages
+## 🚀 4. Deployment Guidelines
+Follow these standards to ensure a secure, high-performance, and predictable production environment:
 
-- [Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)
-- [Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)
-- [Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)
-- [Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)
-- [Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)
-- [Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)
-- [System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)
-- [Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)
-- [FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)
-- [Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)
-- [Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)
+* **Environment Isolation**: Maintain strictly separate **Development**, **Staging**, and **Production** environments.
+* **Server Stack**: Optimized for Apache or Nginx with **PHP 8.1+**.
+* **Performance**: Always enable **OPcache** to accelerate PHP request handling.
+* **Permissions**: Grant proper write access to the `writable/` and `logs/` directories.
+* **Data Integrity**: Schedule regular MySQL backups and enforce daily automated snapshots.
+* **Security Essentials**: Force **HTTPS**, implement strict RBAC, validate all inputs, and maintain detailed audit logs.
+
+---
+
+## 🔗 Quick Navigation
+
+### 🚀 Getting Started
+* 🏁 **[Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)**
+* 🏠 **[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)**
+* ⚙️ **[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)**
+
+### 🧠 Knowledge Base
+* 🧠 **[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)**
+* 🛠️ **[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)**
+* 🔐 **[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)**
+* ❓ **[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)**
+
+### 🛠️ Developer & Community
+* 🏗️ **[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)**
+* ☁️ **[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)**
+* 👥 **[Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)**
+* 🤝 **[Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)**
+
+---
+**Developed with ❤️ by [SOHUB (Solution Hub Technologies)](https://sohub.com.bd/)**
