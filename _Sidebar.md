@@ -1,13 +1,22 @@
-## Quick Links to Key Pages
+# 🏢 EMP — The Business Operating System
+> **"EMP is not an HR tool. It is an execution system designed to stop follow-ups, reduce chaos, and make ownership visible."**
 
-- [Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)
-- [Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)
-- [Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)
-- [Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)
-- [Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)
-- [Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)
-- [System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)
-- [Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)
-- [FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)
-- [Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)
-- [Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)
+If your organization feels busy but progress feels slow, the problem is not your people. The problem is the system your work depends on. EMP replaces fragile human memory with a **System-First Architecture**.
+
+### 💎 The EMP Way
+* **If it’s not in the system, it doesn’t exist.**
+* **Silence means agreement.**
+* **The system remembers; humans execute.**
+
+---
+
+### 🧭 System Roadmap
+* 🧠 **[Why EMP Exists](Why-EMP-Exists)** — Understanding the pattern of failure we are fixing.
+* ⚖️ **[What EMP is NOT](What-EMP-is-NOT)** — Defining the system boundaries and filtering users.
+* 📏 **[How EMP Defines Work](How-EMP-Defines-Work)** — The 3 Unbreakable Laws of ownership.
+* ⚙️ **[Execution & System Logic](Execution-&-System-Logic)** — How rules are enforced (RDC, Attendance, Payroll).
+* 👥 **[Ownership & Responsibility](Ownership-&-Responsibility)** — Mapping roles to system accountability.
+* 🏁 **[Getting Started](Getting-Started)** — Onboarding your organization in 10 minutes.
+
+---
+**[Developer Gateway]** — [System Architecture](System-Architecture) | [Installation Guide](Installation-Guide) | [FAQ](FAQ-&-Troubleshooting)
