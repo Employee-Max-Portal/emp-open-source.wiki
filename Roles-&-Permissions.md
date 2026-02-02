@@ -1,114 +1,67 @@
-# Roles & Permissions 
+# 🔐 Roles & Permissions
+> **"Access with Accountability: Ensuring the right people have the right tools to drive execution."**
 
-## Introduction
-
-EMP assigns **roles and permissions** to ensure that each user has the correct access to features and data. Proper configuration guarantees clarity, accountability, and secure operations.
-
----
-
-## Role Types
-
-### 1. Employee
-
-* Access Level: Basic usage of the system
-* Permissions:
-
-  * View and update own tasks
-  * Submit leave requests
-  * View personal KPIs and goals
-  * Access assigned resources and assets
-* Restrictions: Cannot assign tasks, approve leaves, or access other employees' data
-
-### 2. Manager
-
-* Access Level: Team-level oversight
-* Permissions:
-
-  * Assign and monitor tasks for team members
-  * Approve/reject leave requests
-  * View team performance and KPIs
-  * Access reports for team and department
-  * Trigger escalations for overdue tasks or non-compliance
-
-### 3. Admin / HR
-
-* Access Level: Full system access
-* Permissions:
-
-  * Configure company, departments, and branches
-  * Add/remove employees
-  * Assign roles and permissions
-  * Configure workflows, policies, and SOPs
-  * Access all reports (HR, Payroll, Finance, Operations)
-  * Manage integrations and system-wide settings
-
-### 4. Optional / Custom Roles
-
-* Some organizations may define custom roles based on project or team requirements.
-* Example: Finance Officer, Project Lead, Auditor
-* Permissions are configurable per module and use case
+EMP assigns roles and permissions to ensure system integrity, data security, and operational clarity. Proper configuration guarantees that every action is traceable and every user is focused on their specific responsibilities.
 
 ---
 
-## Feature-wise Permission Mapping (Text Format)
+## 🎭 Core Role Types
 
-* **Work & Execution**
+### 1️⃣ Employee (The Executor)
+* **Focus**: Personal task execution and basic system usage.
+* **✅ Permissions**: View/update own tasks, submit leave requests, track personal KPIs, and access assigned assets.
+* **🚫 Restrictions**: Cannot assign tasks to others, approve leaves, or access peer data.
 
-  * Employee: Update tasks
-  * Manager: Assign & monitor tasks
-  * Admin/HR: Configure workflows
+### 2️⃣ Manager (The Facilitator)
+* **Focus**: Team-level oversight and removing blockers.
+* **✅ Permissions**: Assign tasks to team members, approve/reject leaves, track team performance, and trigger escalations for non-compliance.
+* **🚫 Restrictions**: Limited to their specific department or team data.
 
-* **Goals & Performance**
-
-  * Employee: View/update own goals
-  * Manager: Review team goals & KPIs
-  * Admin/HR: Configure KPIs
-
-* **People & HR**
-
-  * Employee: View own data
-  * Manager: Monitor team attendance
-  * Admin/HR: Full employee management
-
-* **Payroll & Finance**
-
-  * Employee: View salary
-  * Manager: Approve expenses
-  * Admin/HR: Full finance access
-
-* **Operations & Compliance**
-
-  * Employee: Follow SOPs
-  * Manager: Monitor adherence
-  * Admin/HR: Configure rules
-
-* **Delivery & Execution Control (RDC)**
-
-  * Employee: Update progress
-  * Manager: Track delivery performance
-  * Admin/HR: Configure tracking rules
+### 3️⃣ Admin / HR (The Controller)
+* **Focus**: Full system governance and policy enforcement.
+* **✅ Permissions**: Full system access, user management (Add/Remove), workflow & SOP configuration, payroll rules, and all enterprise-wide reports.
 
 ---
 
-## Tips for Setting Permissions
+## 📊 Feature-wise Permission Mapping
 
-* Always assign the **least privilege necessary** for the role.
-* Periodically review roles and permissions to ensure compliance.
-* Clearly document all roles and share with relevant users.
-* Use permission templates for quick onboarding of new employees.
+| Module | 👤 Employee | 👥 Manager | 🛠️ Admin/HR |
+| :--- | :--- | :--- | :--- |
+| **Work & Execution** | Update own tasks | Assign & Monitor tasks | Configure workflows |
+| **Goals & Performance** | View personal KPIs | Review team performance | Standardize KPIs |
+| **People & HR** | View personal data | Monitor team attendance | Full employee lifecycle |
+| **Payroll & Finance** | View own salary | Approve team expenses | Full financial access |
+| **Ops & Compliance** | Adhere to SOPs | Trigger escalations | Define rules & SOPs |
+| **Delivery (RDC)** | Update progress | Track delivery metrics | Configure tracking rules |
 
 ---
 
-## Quick Links to Key Pages
+## 💡 Best Practices for Permission Management
+* ⚖️ **Least Privilege**: Always assign the minimum access level necessary for a user to perform their job.
+* 🔄 **Periodic Audits**: Regularly review user roles to ensure they align with current organizational changes.
+* 📝 **Transparency**: Clearly communicate role boundaries to avoid confusion or "who was supposed to do this?" drama.
+* 🧩 **Templates**: Use role templates during onboarding for quick and error-free setup.
 
-- [Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)
-- [Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)
-- [Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)
-- [Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)
-- [Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)
-- [Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)
-- [System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)
-- [Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)
-- [FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)
-- [Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)
-- [Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)
+---
+
+## 🔗 Quick Navigation
+
+### 🚀 Getting Started
+* 🏁 **[Start Here](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Start-Here)**
+* 🏠 **[Home](https://github.com/Employee-Max-Portal/emp-open-source/wiki)**
+* ⚙️ **[Getting Started](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Getting%E2%80%90Started)**
+
+### 🧠 Knowledge Base
+* 🧠 **[Core Philosophy & WHY](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Core-Philosophy)**
+* 🛠️ **[Features](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Features)**
+* 🔐 **[Roles & Permissions](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Roles-&-Permissions)**
+* ❓ **[FAQ & Troubleshooting](https://github.com/Employee-Max-Portal/emp-open-source/wiki/FAQ-&-Troubleshooting)**
+
+### 🛠️ Developer & Community
+* 🏗️ **[System Architecture & Developer Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/System-Architecture-&-Developer-Guide)**
+* ☁️ **[Open Source vs EMP Cloud](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Open-Source-vs-EMP-Cloud)**
+* 👥 **[Contact / Community Guide](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contact---Community--Guide)**
+* 🤝 **[Contribution Guidelines](https://github.com/Employee-Max-Portal/emp-open-source/wiki/Contribution-Guidelines)**
+
+---
+**Developed with ❤️ by [SOHUB (Solution Hub Technologies)](https://sohub.com.bd/)**
