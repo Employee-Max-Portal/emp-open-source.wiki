@@ -43,10 +43,12 @@ You can inspect, adapt, and grow with it without restrictions.
 
 ### Q6: Where can I see how EMP works?
 
- **open source repository to explore:**  
-- Core modules  
-- Task & project tracking  
-- Attendance, payroll, leave, and more 
+
+Try the live demo
+Read the Wiki
+[Join](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT). the community to see real use-cases
+
+
 
 ---
 
