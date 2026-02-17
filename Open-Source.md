@@ -30,4 +30,4 @@ No lock-in. No black box.
 - If no one owns it, no one will do it.
 - If it's not visible, it's not accountable.
 
-This is not about pressure. This is about clarity.
+**This is not about pressure. This is about clarity.**
