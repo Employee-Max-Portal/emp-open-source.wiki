@@ -43,8 +43,7 @@ Yes. Being open source, EMP allows:
 ---
 
 ### Where can I see how EMP works?
- **open source repository
-** to explore:  
+ **open source repository to explore:  
 - Core modules  
 - Task & project tracking  
 - Attendance, payroll, leave, and more  
@@ -53,11 +52,7 @@ Yes. Being open source, EMP allows:
 
 ### Where should I ask for support, report issues, or share ideas?
 - Visit the 
-**official support channels
-** listed in the repository or website  
-- Open 
-**issues
+**official support channels listed in the repository or website Open issues
 ** for bugs or feature requests  
-- Share ideas in **community discussions
-** or forums  
+- Share ideas in community discussions or forums  
 
