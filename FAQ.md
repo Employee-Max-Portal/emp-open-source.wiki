@@ -1,6 +1,6 @@
 #  Frequently Asked Questions (FAQ)
 
-### Q1:What is EMP?
+### Q1: What is EMP?
 **EMP (Employee Max Portal)** automates HR and operational processes, helping organizations manage:  
 - Employees  
 - Attendance  
@@ -10,7 +10,7 @@
 
 ---
 
-### Who can use EMP?
+### Q2: Who can use EMP?
 EMP is designed for:  
 - Founders managing multiple responsibilities  
 - Managers who want clarity for their teams  
@@ -18,7 +18,7 @@ EMP is designed for:
 
 ---
 
-### How is EMP different from Task or HR tools?
+### Q3: How is EMP different from Task or HR tools?
 - Most tools try to manage people; **EMP designs how work behaves**  
 - EMP removes ambiguity instead of adding unnecessary features  
 - EMP ensures clarity in ownership, deadlines, and visibility  
