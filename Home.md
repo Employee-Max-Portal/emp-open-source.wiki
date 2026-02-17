@@ -77,6 +77,6 @@ EMP exists to replace memory with structure.
 
 
 ---
-**[Support & Community]** — [Contact & Community Guide](Contact-&-Community-Guide) | [FAQ](FAQ-&-Troubleshooting)
+**[Support & Community]** — [[EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).]([EMP-Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).) | 
 
 **[Developer Gateway]** — [System Architecture](System-Architecture) | [Installation Guide](Installation-Guide)
