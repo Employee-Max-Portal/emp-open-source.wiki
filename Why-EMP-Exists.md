@@ -4,13 +4,16 @@
 # Why EMP Exists
 
 We didn't start with software. We started with a problem.  
-Years of working with Bangladeshi businesses — small teams, growing companies, busy founders — everywhere, we saw the same pattern.
+Years of working with Bangladeshi businesses — small teams, growing companies, busy founders 
+
+**— everywhere, we saw the same pattern.**
 
 People were motivated.  
 People were working hard.  
 But work kept breaking.  
 
-The same problems, again and again:  
+**The same problems, again and again ** 
+
 - Tasks were discussed, not written  
 - Responsibility was not clear  
 - Deadlines were forgotten  
