@@ -105,7 +105,7 @@ When these answers are clear, work moves naturally.
 
 ---
 
-## Why Open Source
+## Why Open Source?
 
 Because trust matters.  
 
@@ -114,7 +114,7 @@ Bangladeshi businesses need:
 - Flexibility  
 - Control  
 
-**EMP is open source so that: ** 
+### EMP is open source so that:  
 - Anyone can inspect it  
 - Anyone can adapt it  
 - Anyone can grow with it  
