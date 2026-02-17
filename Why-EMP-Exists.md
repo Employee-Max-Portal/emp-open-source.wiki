@@ -29,8 +29,11 @@
 Bangladesh is full of motivation.
 
 • Books.
+
 • Speeches.
+
 • Facebook posts.
+
 • Advice everywhere.
 
 ###  But motivation fades.
@@ -38,10 +41,12 @@ Bangladesh is full of motivation.
 When motivation fades, work depends on:
 
 • Memory
+
 • Mood
+
 • Reminders from other people
 
-That's when delays, excuses, and stress begin.
+**That's when delays, excuses, and stress begin.**
 
 We realized something important
 People don't fail.
