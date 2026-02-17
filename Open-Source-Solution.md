@@ -12,17 +12,19 @@
 - Grow with it
 No lock-in. No black box.
 
-Built for today. Designed for tomorrow. EMP starts as a discipline system. Next, we will add:
+ ## Built for today.
+ ### Designed for tomorrow. 
+**EMP starts as a discipline system. Next, we will add:**
 - Cloud-hosted versions
 - AI-powered insights
 - Smart reminders based on behavior
 - Predictive delay detection
-But the foundation stays the same:
+**But the foundation stays the same:**
 - Clear work
 - Clear ownership
 - Clear execution
 
-EMP philosophy:
+### EMP philosophy:
 - If it's not written, it doesn't exist.
 - If no one owns it, no one will do it.
 - If it's not visible, it's not accountable.
