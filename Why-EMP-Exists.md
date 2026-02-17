@@ -3,7 +3,7 @@
 We didn't start with software. We started with a problem.  
 Years of working with Bangladeshi businesses — small teams, growing companies, busy founders 
 
- ** Everywhere, we saw the same pattern.**
+**Everywhere, we saw the same pattern.**
 
 People were motivated.  
 People were working hard.  
