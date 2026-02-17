@@ -1,6 +1,6 @@
 #  Frequently Asked Questions (FAQ)
 
-###Q1 What is EMP?
+### Q1 What is EMP?
 **EMP (Employee Max Portal)** automates HR and operational processes, helping organizations manage:  
 - Employees  
 - Attendance  
