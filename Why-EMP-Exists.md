@@ -146,11 +146,11 @@ But the foundation will never change.
 - If no one owns it, no one will do it.  
 - If it's not visible, it's not accountable.  
 
-### This is not a feature list. This is a way of working.
+**This is not a feature list. This is a way of working.**
 
 ---
 
-** Who EMP is Really For**
+# Who EMP is Really For
 
 EMP is for people who believe:  
 - Clarity is better than motivation  
