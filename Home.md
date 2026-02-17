@@ -66,12 +66,12 @@ EMP exists to replace memory with structure.
 
 
 ### 🧭 System Roadmap
-* 🧠 **[Why EMP Exists](Why-EMP-Exists)** — Understanding the pattern of failure we are fixing.
-* ⚖️ **[What EMP is NOT](What-EMP-is-NOT)** — Defining the system boundaries and filtering users.
-* 📏 **[How EMP Defines Work](How-EMP-Defines-Work)** — The 3 Unbreakable Laws of ownership.
-* ⚙️ **[Execution & System Logic](Execution-&-System-Logic)** — How rules are enforced (RDC, Attendance, Payroll).
-* 👥 **[Ownership & Responsibility](Ownership-&-Responsibility)** — Mapping roles to system accountability.
-* 🏁 **[Getting Started](Getting-Started)** — Onboarding your organization in 10 minutes.
+* 🧠 **[Open Source Solution](Open Source Solution)** 
+* ⚖️ **[How it Works](How it Works)** 
+* 📏 **[WHY EMP EXISTS](WHY EMP EXISTS)** 
+* ⚙️ **[Open source](Open source)** 
+* 👥 **[FAQ](FAQ)** 
+* 🏁 **[Complete Enterprise HR & Workforce Management ](Complete Enterprise HR & Workforce Management)** 
 
 ---
 **[Support & Community]** — [Contact & Community Guide](Contact-&-Community-Guide) | [FAQ](FAQ-&-Troubleshooting)
