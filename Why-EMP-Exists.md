@@ -22,7 +22,7 @@ But progress was slow.
 
 **This wasn't because people didn't care.**
 
- ### Motivation was not the problem.
+# Motivation was not the problem.
   
 Bangladesh is full of motivation:  
 - Books  
@@ -48,7 +48,7 @@ But when work depends on clear systems, **ordinary people do extraordinary work.
 
 ---
 
-**Discipline is not pressure**
+# Discipline is not pressure
 
 In many places, discipline sounds harsh.  
 To us, discipline means something else.
@@ -69,10 +69,10 @@ To us, discipline means something else.
 
 ---
 
-**EMP Purpose**
+# EMP Purpose
 
 That's where EMP was born.  
-EMP was not built to:  
+**EMP was not built to:**  
 - Motivate people  
 - Monitor people  
 - Control people  
@@ -95,7 +95,7 @@ No drama.
 
 **This is not an HR tool**. Most tools try to manage people.  
 
-### EMP designs how work behaves.
+**EMP designs how work behaves.**
 
 It answers simple questions:  
 - Who owns this?  
@@ -106,11 +106,11 @@ When these answers are clear, work moves naturally.
 
 ---
 
-**Why Open Source?**
+# Why Open Source?
 
 Because trust matters.  
 
-Bangladeshi businesses need:  
+**Bangladeshi businesses need:**  
 - Transparency  
 - Flexibility  
 - Control  
@@ -124,7 +124,7 @@ Bangladeshi businesses need:
 
 ---
 
-** Built for Bangladesh. Ready for the Future**
+# Built for Bangladesh. Ready for the Future
 
 EMP is designed for real Bangladeshi businesses today:  
 - Simple teams  
@@ -136,11 +136,11 @@ In the future, EMP will grow:
 - AI-powered insights  
 - Smarter predictions  
 
-But the foundation will never change.
+**But the foundation will never change.**
 
 ---
 
-**Our Core Belief**
+# Our Core Belief
 
 - If it's not written, it doesn't exist.  
 - If no one owns it, no one will do it.  
