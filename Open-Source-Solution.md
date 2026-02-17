@@ -12,8 +12,8 @@
 - Grow with it
 No lock-in. No black box.
 
- ## Built for today.
- ### Designed for tomorrow. 
+##  Built for today.
+##  Designed for tomorrow. 
 **EMP starts as a discipline system. Next, we will add:**
 - Cloud-hosted versions
 - AI-powered insights
