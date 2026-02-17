@@ -25,13 +25,13 @@ EMP is designed for:
 
 ---
 
-### Is EMP free?
+### Q4: Is EMP free?
 EMP is **open source** and can be used freely.  
 You can inspect, adapt, and grow with it without restrictions.  
 
 ---
 
-### Can we customize or extend EMP?
+### Q5: Can we customize or extend EMP?
 
 **Yes.** Being open source, EMP allows:  
 - Self-hosting  
@@ -41,7 +41,7 @@ You can inspect, adapt, and grow with it without restrictions.
 
 ---
 
-### Where can I see how EMP works?
+### Q6: Where can I see how EMP works?
 
  **open source repository to explore:**  
 - Core modules  
@@ -50,58 +50,58 @@ You can inspect, adapt, and grow with it without restrictions.
 
 ---
 
-### Where should I ask for support, report issues, or share ideas?
+### Q7: Where should I ask for support, report issues, or share ideas?
 
 For any kind of support, bugs, feature ideas, or usage questions, please post directly in our [EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).
 This helps everyone learn together and allows us to improve EMP based on real-world usage and feedback.
  
 ---
 
- **What if I forget my password?**  
+### Q8: What if I forget my password? 
 
 Use the "Forgot Password" option on the login page. You will receive instructions to reset your password via email.
 
 ---
 
-###  How do I submit a leave request? 
+### Q9: How do I submit a leave request? 
 
 Navigate to the Leave module, select the leave type, choose dates, and submit. Your manager will approve or reject it.
 
 ---
 
-### How do I track my tasks or to-dos? 
+### Q10: How do I track my tasks or to-dos? 
  
 Access the To-do/Tasks section to view pending, in-progress, or completed tasks. You can also add notes or mark progress.
 
 ---
 
-### Who do I contact for help or support? 
+### Q11: Who do I contact for help or support? 
 
 For technical issues, contact your organization’s EMP admin or IT team. For guidance on using EMP features, consult the EMP wiki or help documentation.
 
 ---
 
-### Is my data safe in EMP? 
+### Q12: Is my data safe in EMP? 
 
 **Yes.** EMP follows strict security protocols, including role-based access, encrypted storage, and optional self-hosted deployment for maximum control.
 
 ---
 
-###  Why can’t I see a report?
+###  Q13: Why can’t I see a report?
  
 - Your role may not have permission to access certain reports.  
 - The report may be restricted based on project or department-level settings.
 
 ---
 
-### What is the difference between EMP Open Source and EMP Cloud? 
+### Q14: What is the difference between EMP Open Source and EMP Cloud? 
  
 - Open Source is self-hosted, customizable, and free.  
 - Cloud is managed, subscription-based, and multi-tenant.
 
 ---
 
-### How is performance measured?  
+### Q15: How is performance measured?  
 
 - By outcomes and task completion — key factors include task completion, quality, contribution, and consistency.
 
