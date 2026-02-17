@@ -1,13 +1,11 @@
-Create a professional wiki page for EMP Open Source using the following content. Organize it into clear sections with headings, bullet points, and emphasis. Maintain a clean, readable, and professional style suitable for GitHub wiki or internal documentation.
 
-Content:
 
 Open source from day one. EMP is open source because:
 - Trust matters in Bangladesh
 - Businesses need flexibility
 - Systems should be transparent
 
-You can:
+### You can:
 - Self-host
 - Customize
 - Contribute
