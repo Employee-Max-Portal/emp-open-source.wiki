@@ -109,8 +109,8 @@ For technical issues, contact your organization’s EMP admin or IT team. For gu
 
 ### Quick Troubleshooting Tips
 
-- Check permissions: Ensure your role allows access to the feature.  
-- Verify system status: Confirm APIs, database, and notifications are running; review logs if self-hosted.  
-- Keep tools updated: Use the latest browser or mobile app version.  
-- Consult resources: Refer to the Wiki or SOPs before reporting issues.  
-- Contact support: Reach out to your Admin or IT if the problem persists.
+**- Check permissions:** Ensure your role allows access to the feature.  
+**- Verify system status:** Confirm APIs, database, and notifications are running; review logs if self-hosted.  
+**- Keep tools updated:** Use the latest browser or mobile app version.  
+**- Consult resources:** Refer to the Wiki or SOPs before reporting issues.  
+**- Contact support:** Reach out to your Admin or IT if the problem persists.
