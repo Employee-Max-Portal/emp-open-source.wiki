@@ -66,7 +66,7 @@ EMP exists to replace memory with structure.
 
 
 ### 🧭 System Roadmap
-- 🧠 [Open Source Solution](Open-Source-Solution)
+- 🧠 [Solution](Solution)
 - ⚖️ [How It Works](How-It-Works)
 - 📏 [WHY EMP EXISTS](Why-EMP-Exists)
 - ⚙️ [Open Source](Open-Source)
