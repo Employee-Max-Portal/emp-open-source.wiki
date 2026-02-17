@@ -51,8 +51,5 @@ Yes. Being open source, EMP allows:
 ---
 
 ### Where should I ask for support, report issues, or share ideas?
-- Visit the 
-**official support channels listed in the repository or website Open issues
-** for bugs or feature requests  
-- Share ideas in community discussions or forums  
-
+For any kind of support, bugs, feature ideas, or usage questions, please post directly in our [EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).
+This helps everyone learn together and allows us to improve EMP based on real-world usage and feedback.
