@@ -66,12 +66,12 @@ EMP exists to replace memory with structure.
 
 
 ### 🧭 System Roadmap
-* 🧠 **[Open Source Solution](Open Source Solution)** 
-* ⚖️ **[How it Works](How it Works)** 
-* 📏 **[WHY EMP EXISTS](WHY EMP EXISTS)** 
-* ⚙️ **[Open source](Open source)** 
+🧠 [Open Source Solution](Open-Source-Solution)
+⚖️ [How it Works](How-it-Works)
+📏 [WHY EMP EXISTS](WHY-EMP-EXISTS)
+⚙️ [Open source](Open-source)
 * 👥 **[FAQ](FAQ)** 
-* 🏁 **[Complete Enterprise HR & Workforce Management ](Complete Enterprise HR & Workforce Management)** 
+🏁 [Complete Enterprise HR & Workforce Management](Complete-Enterprise-HR-&-Workforce-Management)
 
 ---
 **[Support & Community]** — [Contact & Community Guide](Contact-&-Community-Guide) | [FAQ](FAQ-&-Troubleshooting)
