@@ -1,18 +1,15 @@
 # 🧠 Why EMP Exists
 
-
-# Why EMP Exists
-
 We didn't start with software. We started with a problem.  
 Years of working with Bangladeshi businesses — small teams, growing companies, busy founders 
 
-**— everywhere, we saw the same pattern.**
+ ### Everywhere, we saw the same pattern.
 
 People were motivated.  
 People were working hard.  
 But work kept breaking.  
 
-**The same problems, again and again ** 
+### The same problems, again and again  
 
 - Tasks were discussed, not written  
 - Responsibility was not clear  
@@ -22,16 +19,19 @@ But work kept breaking.
 
 Everyone was busy.  
 But progress was slow.  
-This wasn't because people didn't care.
 
-Motivation was not the problem.  
+### This wasn't because people didn't care.
+
+## Motivation was not the problem.
+  
 Bangladesh is full of motivation:  
 - Books  
 - Speeches  
 - Facebook posts  
 - Advice everywhere  
 
-But motivation fades.  
+### But motivation fades. 
+ 
 When motivation fades, work depends on:  
 - Memory  
 - Mood  
@@ -58,7 +58,8 @@ To us, discipline means something else.
 - Clear deadlines  
 - Clear visibility  
 
-When things are clear:  
+### When things are clear  
+
 - There is less tension  
 - Less confusion  
 - Less conflict  
@@ -75,23 +76,25 @@ EMP was not built to:
 - Monitor people  
 - Control people  
 
-EMP was built to:  
+### EMP was built to:
+  
 - Remove ambiguity  
 - Replace memory with structure  
 - Protect motivated people from chaos  
 
-EMP makes sure:  
-- ✓ Every task has an owner  
-- ✓ Every owner has a deadline  
-- ✓ Everything is visible  
+### EMP makes sure: 
+ 
+ ✓ Every task has an owner  
+ ✓ Every owner has a deadline  
+ ✓ Everything is visible  
 
 No guessing.  
 No chasing.  
 No drama.  
 
-This is not an HR tool. Most tools try to manage people.  
+**This is not an HR tool**. Most tools try to manage people.  
 
-**EMP designs how work behaves.**
+### EMP designs how work behaves.
 
 It answers simple questions:  
 - Who owns this?  
@@ -111,7 +114,7 @@ Bangladeshi businesses need:
 - Flexibility  
 - Control  
 
-EMP is open source so that:  
+**EMP is open source so that: ** 
 - Anyone can inspect it  
 - Anyone can adapt it  
 - Anyone can grow with it  
