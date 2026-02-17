@@ -1,5 +1,3 @@
-# 🧠 Why EMP Exists
-
 We didn't start with software. We started with a problem.  
 Years of working with Bangladeshi businesses — small teams, growing companies, busy founders 
 
