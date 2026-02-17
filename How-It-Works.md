@@ -4,15 +4,15 @@ Content:
 
 Three simple principles that transform how your team operates. No complexity. No learning curve.
 
-Principle 01 . Clear Ownership:
+Principle 01 - Clear Ownership:
 - One task. One owner.
 - Every task has exactly one responsible person. No confusion about who's accountable.
 
-Principle 02 . Time-bound:
+Principle 02 - Time-bound:
 - Every owner has a deadline.
 - No deadline means no real task. Every commitment comes with a clear timeline.
 
-Principle 03 . Total Visibility:
+Principle 03 - Total Visibility:
 - Everything is visible.
 - No guessing. No chasing. No excuses. Full transparency for everyone involved.
 
