@@ -66,6 +66,17 @@ EMP exists to replace memory with structure.
 
 
 ### 🧭 System Roadmap
+🧠 Open Source Solution
+
+⚖️ How It Works
+
+📏 WHY EMP EXISTS
+
+⚙️ Open Source
+
+👥 FAQ
+
+🏁 Complete Enterprise HR & Workforce Management
 🧠[Open Source Solution](Open-Source-Solution)
 ⚖️[How it Works](How-it-Works)
 📏[WHY EMP EXISTS](WHY-EMP-EXISTS)
