@@ -13,11 +13,11 @@
 
 ### The same problems, again and again
 
-* Tasks were discussed, not written
-* Responsibility was not clear
-* Deadlines were forgotten
-* Managers kept following up
-* WhatsApp became the main system
+• Tasks were discussed, not written
+• Responsibility was not clear
+• Deadlines were forgotten
+• Managers kept following up
+• WhatsApp became the main system
 
 - Everyone was busy.
 - But progress was slow.
@@ -28,10 +28,10 @@
 
 Bangladesh is full of motivation.
 
-- Books.
-- Speeches.
-- Facebook posts.
-- Advice everywhere.
+• Books.
+• Speeches.
+• Facebook posts.
+• Advice everywhere.
 
 ###  But motivation fades.
 
@@ -61,9 +61,9 @@ ordinary people do extraordinary work.
 
 **Discipline means:**
 
-* Clear ownership
-* Clear deadlines
-* Clear visibility
+• Clear ownership
+• Clear deadlines
+• Clear visibility
 
 **When things are clear:**
 
@@ -82,9 +82,9 @@ ordinary people do extraordinary work.
 
 **EMP was built to:**
 
-* Remove ambiguity
-* Replace memory with structure
-* Protect motivated people from chaos
+• Remove ambiguity
+• Replace memory with structure
+• Protect motivated people from chaos
 
 **EMP makes sure:**
 
