@@ -22,9 +22,9 @@ But progress was slow.
 
 **This wasn't because people didn't care.**
 
-# Motivation was not the problem.
-  
 ---
+
+# Motivation was not the problem.
 
 Bangladesh is full of motivation:  
 - Books  
