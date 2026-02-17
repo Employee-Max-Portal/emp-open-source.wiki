@@ -165,3 +165,5 @@ If you believe that, EMP will feel natural to you.
 ### EMP changes the system people work in.
 
 **That's why it works.**
+---
+**Next:** [What Emp is NOT](What-EMP-is-NOT) | **Back to** [Home](Home)
