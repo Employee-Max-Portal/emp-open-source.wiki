@@ -1,6 +1,6 @@
+# Open source from day one.
+ ### EMP is open source because:
 
-
-Open source from day one. EMP is open source because:
 - Trust matters in Bangladesh
 - Businesses need flexibility
 - Systems should be transparent
