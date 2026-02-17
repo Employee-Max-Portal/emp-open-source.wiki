@@ -46,6 +46,6 @@ This is a system problem.
 
 
 ---
-**[Support & Community]** — [[EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).]([EMP-Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).) | 
+**Support & Community** — [EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT)| 
 
-**[Developer Gateway]** — [System Architecture](System-Architecture) | [Installation Guide](Installation-Guide)
+**Developer Gateway** — [System Architecture](System-Architecture) | [Installation Guide](Installation-Guide)
