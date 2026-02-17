@@ -43,10 +43,10 @@ You can inspect, adapt, and grow with it without restrictions.
 
 ### Q6: Where can I see how EMP works?
 
-
-Try the live demo
-Read the Wiki
+Try the live [demo](https://demo-emp.sohub.com.bd/)
+Read the [Wiki](https://github.com/Employee-Max-Portal/emp-open-source/wiki)
 [Join](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT) the community to see real use-cases
+Try the live demo
 
 
 
