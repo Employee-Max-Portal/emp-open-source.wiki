@@ -46,7 +46,7 @@ You can inspect, adapt, and grow with it without restrictions.
 
 Try the live demo
 Read the Wiki
-[Join](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT) the community to see real use-cases
+[Join] (https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT) the community to see real use-cases
 
 
 
