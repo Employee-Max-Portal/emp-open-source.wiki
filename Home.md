@@ -1,7 +1,9 @@
 # 🏢 EMP — Employee Max Portal
+
 Work should move forward.
 Not depend on memory.
-> **"EMP EMP is a discipline and accountability system built for Bangladeshi businesses.
+
+**"EMP EMP is a discipline and accountability system built for Bangladeshi businesses.
       Motivation starts work. Systems finish it."**
 
 ### 💎Problem
@@ -10,7 +12,7 @@ The problem is not people.
 Bangladeshi businesses are full of motivated people.
 But work still breaks.
 
-Why?
+### Why?
 
 💬 Tasks are given verbally
 
@@ -27,13 +29,13 @@ This is not a motivation problem.
 This is a system problem.
 
 
-Complete Solution
+**Complete Solution**
 
 SOHUB Employee Management System
 
 EMP (Employee Max Portal) is a Business Operating System that transfers operational responsibility from people to systems—driving clarity, accountability, and scalable execution across teams.
 
-Core Modules
+**Core Modules**
 
 👤 Employee Management
 Complete lifecycle management
@@ -53,7 +55,7 @@ Track organizational goals
 ⭐ Performance
 KPI & 360° feedback
 
-View Complete Solution
+**View Complete Solution**
 
 When work depends on memory, it fails.
 
