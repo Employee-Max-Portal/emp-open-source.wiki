@@ -50,42 +50,63 @@ You can inspect, adapt, and grow with it without restrictions.
 - Task & project tracking  
 - Attendance, payroll, leave, and more 
 
+---
+
 ### Where should I ask for support, report issues, or share ideas?
 
 For any kind of support, bugs, feature ideas, or usage questions, please post directly in our [EMP Community](https://www.facebook.com/groups/1381078433708350/?ref=share&mibextid=NSMWBT).
 This helps everyone learn together and allows us to improve EMP based on real-world usage and feedback.
  
+---
 
  **What if I forget my password?**  
 
 Use the "Forgot Password" option on the login page. You will receive instructions to reset your password via email.
 
+---
+
 ** How do I submit a leave request? ** 
 
 Navigate to the Leave module, select the leave type, choose dates, and submit. Your manager will approve or reject it.
 
- **How do I track my tasks or to-dos?** 
+---
+
+**How do I track my tasks or to-dos?** 
  
 Access the To-do/Tasks section to view pending, in-progress, or completed tasks. You can also add notes or mark progress.
 
- **Who do I contact for help or support? ** 
+---
+
+**Who do I contact for help or support? ** 
 
 For technical issues, contact your organization’s EMP admin or IT team. For guidance on using EMP features, consult the EMP wiki or help documentation.
 
- **Is my data safe in EMP? ** 
+---
 
-Yes. EMP follows strict security protocols, including role-based access, encrypted storage, and optional self-hosted deployment for maximum control.
+**Is my data safe in EMP? ** 
+
+**Yes.** EMP follows strict security protocols, including role-based access, encrypted storage, and optional self-hosted deployment for maximum control.
+
+---
 
 ** Why can’t I see a report? ** 
 - Your role may not have permission to access certain reports.  
 - The report may be restricted based on project or department-level settings.
 
-Q14: What is the difference between EMP Open Source and EMP Cloud?  
+---
+
+ **What is the difference between EMP Open Source and EMP Cloud? **
+ 
 - Open Source is self-hosted, customizable, and free.  
 - Cloud is managed, subscription-based, and multi-tenant.
 
-Q15: How is performance measured?  
+---
+
+ **How is performance measured? ** 
+
 - By outcomes and task completion — key factors include task completion, quality, contribution, and consistency.
+
+---
 
 ### Quick Troubleshooting Tips
 
