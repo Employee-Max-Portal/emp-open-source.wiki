@@ -145,7 +145,7 @@ But the foundation will never change.
 - If no one owns it, no one will do it.  
 - If it's not visible, it's not accountable.  
 
-This is not a feature list. This is a way of working.
+### This is not a feature list. This is a way of working.
 
 ---
 
@@ -158,7 +158,7 @@ EMP is for people who believe:
 
 If you believe that, EMP will feel natural to you.  
 
-EMP does not try to change people.  
-EMP changes the system people work in.
+### EMP does not try to change people.  
+### EMP changes the system people work in.
 
 **That's why it works.**
