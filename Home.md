@@ -1,14 +1,14 @@
 # 🏢 EMP — Employee Max Portal
 
-Work should move forward.
-Not depend on memory.
+### Work should move forward.
+
+### Not depend on memory.
 
 EMP EMP is a discipline and accountability system built for Bangladeshi businesses.
 Motivation starts work. Systems finish it.
 
-### 💎Problem
+### The problem is not people.
 
-The problem is not people.
 Bangladeshi businesses are full of motivated people.
 But work still breaks.
 
