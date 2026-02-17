@@ -5,6 +5,7 @@ Three simple principles that transform how your team operates. No complexity. No
 ### Principle 01 - Clear Ownership:
 - One task. One owner.
 - Every task has exactly one responsible person. 
+
 No confusion about who's accountable.
 
 ### Principle 02 - Time-bound:
