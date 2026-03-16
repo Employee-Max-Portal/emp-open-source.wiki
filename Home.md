@@ -4,7 +4,7 @@
 
 ### Not depend on memory.
 
-EMP EMP is a discipline and accountability system built for Bangladeshi businesses.
+EMP is a discipline and accountability system built for Bangladeshi businesses.
 Motivation starts work. Systems finish it.
 
 ### The problem is not people.
