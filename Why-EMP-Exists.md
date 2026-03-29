@@ -1,7 +1,7 @@
 # 🧠Why EMP Exists
 
 We didn't start with software. We started with a problem.  
-Years of working with Bangladeshi businesses — small teams, growing companies, busy founders 
+Years of working with Bangladeshi businesses - small teams, growing companies, busy founders 
 
 **Everywhere, we saw the same pattern.**
 
@@ -39,7 +39,7 @@ When motivation fades, work depends on:
 - Mood  
 - Reminders from other people  
 
-That's when delays, excuses, and stress begin.
+That's when delays, excuses and stress begin.
 
 We realized something important: **People don't fail. Systems fail.**
 
