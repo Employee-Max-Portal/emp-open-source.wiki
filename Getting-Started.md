@@ -12,7 +12,7 @@ Before inviting users, you must establish the hierarchy. Access the Admin panel 
 ### Step 2: Configure System Laws
 EMP operates based on rules. You must configure these to fit your reality:
 * **Attendance Policy**: Set QR check-in windows and late-entry thresholds.
-* **Leave Logic**: Define leave types, balances, and approval hierarchies.
+* **Leave Logic**: Define leave types, balances and approval hierarchies.
 * **Escalation Triggers**: Determine when the system should alert managers about delayed tasks.
 
 ### Step 3: Map Ownership (User Setup)
