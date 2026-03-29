@@ -19,6 +19,6 @@ If your organization feels busy but progress feels slow, the problem is not your
 * 🏁 **[Getting Started](Getting-Started)** - Onboarding your organization in 10 minutes.
 
 ---
-**[Support & Community]** - [Contact & Community Guide](Contact-&-Community-Guide) | [FAQ](FAQ-&-Troubleshooting)
+**[Support & Community]** - [Contact & Community Guide](Contact-&-Community-Guide) | [FAQ](FAQ)
 
 **[Developer Gateway]** - [System Architecture](System-Architecture) | [Installation Guide](Installation-Guide)
