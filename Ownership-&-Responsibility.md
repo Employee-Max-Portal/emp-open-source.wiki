@@ -13,4 +13,4 @@ EMP roles define accountability, not just permissions.
 Ensure every department has a designated manager to resolve system-led alerts.
 
 ---
-**Next:** [Open Source & Trust](Open-Source-&-Trust) | **Back to** [Home](Home)
+**Next:** [Solution](Solution) | **Back to** [Home](Home)
