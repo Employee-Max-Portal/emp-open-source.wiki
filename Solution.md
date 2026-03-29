@@ -1,4 +1,4 @@
-# SOHUB Employee Management System
+# SOHUB Employee Max Portal
 ## Complete Enterprise HR & Workforce Management Solution
 
 ---
@@ -181,5 +181,5 @@ Transform your HR operations with SOHUB Employee Management System. Experience t
 
 ---
 
-*SOHUB EMS - Empowering Organizations, Enabling People*
+*SOHUB EMP - Empowering Organizations, Enabling People*
 
