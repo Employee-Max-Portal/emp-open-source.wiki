@@ -31,9 +31,9 @@ Full transparency for everyone involved.
  No complexity. No noise. Just clarity.
 
 **Task Overview Examples:**
-- Update client proposal — Rahim • Completed
-- Prepare monthly report — Fatima • Due in 2 hours
-- Daily Machine Check — Karim • Overdue by 1 day
+- Update client proposal - Rahim • Completed
+- Prepare monthly report - Fatima • Due in 2 hours
+- Daily Machine Check - Karim • Overdue by 1 day
 
 **See everything at a glance:**
 - Who owns what
