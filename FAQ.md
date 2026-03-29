@@ -105,7 +105,7 @@ For technical issues, contact your organization’s EMP admin or IT team. For gu
 
 ### Q15: How is performance measured?  
 
-- By outcomes and task completion — key factors include task completion, quality, contribution and consistency.
+- By outcomes and task completion - key factors include task completion, quality, contribution and consistency.
 
 ---
 
