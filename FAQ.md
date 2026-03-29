@@ -21,13 +21,13 @@ EMP is designed for:
 ### Q3: How is EMP different from Task or HR tools?
 - Most tools try to manage people; **EMP designs how work behaves**  
 - EMP removes ambiguity instead of adding unnecessary features  
-- EMP ensures clarity in ownership, deadlines, and visibility  
+- EMP ensures clarity in ownership, deadlines and visibility  
 
 ---
 
 ### Q4: Is EMP free?
 EMP is **open source** and can be used freely.  
-You can inspect, adapt, and grow with it without restrictions.  
+You can inspect, adapt and grow with it without restrictions.  
 
 ---
 
@@ -67,7 +67,7 @@ Use the "Forgot Password" option on the login page. You will receive instruction
 
 ### Q9: How do I submit a leave request? 
 
-Navigate to the Leave module, select the leave type, choose dates, and submit. Your manager will approve or reject it.
+Navigate to the Leave module, select the leave type, choose dates and submit. Your manager will approve or reject it.
 
 ---
 
@@ -85,7 +85,7 @@ For technical issues, contact your organization’s EMP admin or IT team. For gu
 
 ### Q12: Is my data safe in EMP? 
 
-**Yes.** EMP follows strict security protocols, including role-based access, encrypted storage, and optional self-hosted deployment for maximum control.
+**Yes.** EMP follows strict security protocols, including role-based access, encrypted storage and optional self-hosted deployment for maximum control.
 
 ---
 
@@ -98,21 +98,21 @@ For technical issues, contact your organization’s EMP admin or IT team. For gu
 
 ### Q14: What is the difference between EMP Open Source and EMP Cloud? 
  
-- Open Source is self-hosted, customizable, and free.  
-- Cloud is managed, subscription-based, and multi-tenant.
+- Open Source is self-hosted, customizable and free.  
+- Cloud is managed, subscription-based and multi-tenant.
 
 ---
 
 ### Q15: How is performance measured?  
 
-- By outcomes and task completion — key factors include task completion, quality, contribution, and consistency.
+- By outcomes and task completion — key factors include task completion, quality, contribution and consistency.
 
 ---
 
 ### Quick Troubleshooting Tips
 
 **- Check permissions:** Ensure your role allows access to the feature.  
-**- Verify system status:** Confirm APIs, database, and notifications are running; review logs if self-hosted.  
+**- Verify system status:** Confirm APIs, database and notifications are running; review logs if self-hosted.  
 **- Keep tools updated:** Use the latest browser or mobile app version.  
 **- Consult resources:** Refer to the Wiki or SOPs before reporting issues.  
 **- Contact support:** Reach out to your Admin or IT if the problem persists.
