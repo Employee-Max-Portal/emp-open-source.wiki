@@ -12,7 +12,7 @@ Need direct assistance? Our technical and support teams are available to help yo
 | :--- | :--- |
 | 📩 **Technical Support** | [tech@sohub.com.bd](mailto:tech@sohub.com.bd) |
 | 📞 **Office Phone** | +88 09678 076482 |
-| ⏰ **Support Hours** | 10 AM – 6:30 PM (BST), Sat - Thu |
+| ⏰ **Support Hours** | 10 AM - 6:30 PM (BST), Sat - Thu |
 
 > **💡 Pro Tip:** When reporting a bug, please include your **User Role**, **System Environment (OS/Browser)** and a **Screenshot** for faster resolution.
 
