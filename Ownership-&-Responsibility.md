@@ -7,7 +7,7 @@ EMP roles define accountability, not just permissions.
 | :--- | :--- |
 | **Employee** | Execution & Update status for own tasks. |
 | **Manager** | Monitoring team RDC & removing blockers. |
-| **Admin/HR** | Governance, Policy setting, and Enterprise reports. |
+| **Admin/HR** | Governance, Policy setting and Enterprise reports. |
 
 ### Best Practice:
 Ensure every department has a designated manager to resolve system-led alerts.
