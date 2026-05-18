@@ -2,6 +2,14 @@
 
 ---
 * 📊 **[[Dashboard]]**
+<details>
+<summary>💼 <b>Work Intake</b></summary>
+  
+* 📄 [[Standard Requests]]
+* 🚨 [[Urgent Issues]]
+* 💬 [[Discussion]]
+* 📅 [[Planned Execution]]
+</details>
 
 <details>
 <summary>💼 <b>Work Intake</b></summary>
