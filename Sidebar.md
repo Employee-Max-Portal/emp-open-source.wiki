@@ -74,9 +74,14 @@
 * ⏳ [[Pending Tasks]]
 </details>
 
----
-### ⚙️ System Controls
+<details>
+<summary>📊 <b>TO-Do</b></summary>
+
 * 📝 [[To-Do]]
+<details>
+
+<summary>📊 <b>Reports</b></summary>
+
 * 🤖 [[Android Apps]]
 * 🎯 [[Manage Goals]]
 * ⌛ [[Cron Jobs]]
