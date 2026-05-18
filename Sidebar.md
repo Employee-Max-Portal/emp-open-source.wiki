@@ -2,27 +2,6 @@
 
 ---
 * 📊 **[[Dashboard]]**
-  * 🖥️ [[EMP Dashboard]]
-  * 🔄 [[RDC - Dashboard]]
-  * ✅ [[Tasks - Dashboard]]
-  * 📈 [[Goal - Dashboard]]
-
-### 🛠️ Core Modules
-* 💼 [[Work Intake]]
-* 🔔 [[Activity Feeds]]
-* 👥 [[Human Resource]]
-* ⚖️ [[Rules & Policy]]
-* 📦 [[Shipment Management]]
-
-### 📘 Resources
-* 📅 [[Calendar]]
-
-
-
-### 🏢 EMP - Business OS
-
----
-* 📊 **[[Dashboard]]**
 
 <details>
 <summary>💼 <b>Work Intake</b></summary>
@@ -42,21 +21,57 @@
 * 📝 [[Work Summary]]
 </details>
 
----
-### 🛠️ Other Modules
-* 👥 [[Human Resource]]
-* ⚖️ [[Rules & Policy]]
-* 📦 [[Shipment Management]]
-* 📊 [[Reports]]
-* ⚙️ [[Settings]]
+<details>
+<summary>👥 <b>Human Resource</b></summary>
+  
+* 🏖️ [[Leave]]
+* 📈 [[Promotion]]
+* 🚪 [[Separation]]
+* ⏳ [[Probation]]
+* 📋 [[Ppm]]
+* 🖥️ [[Assets]]
+* 🗺️ [[Organizational Chart]]
+* 🏆 [[Employee Award]]
+* 📞 [[Contact Info]]
+</details>
+
+<details>
+<summary>⚖️ <b>Rules & Policy</b></summary>
+
+* 📜 [[Company Rules & Policy]]
+* 🚫 [[Blacklists]]
+</details>
+
+<details>
+<summary>📦 <b>Shipment Management</b></summary>
+
+* 🚚 [[All Shipments]]
+* 📍 [[Track Shipment]]
+</details>
+
+<details>
+<summary>🔄 <b>Workflow Management</b></summary>
+
+* ⏱️ [[Tracker]]
+* 🤝 [[Team Meetings]]
+* 🔁 [[RDC Management]]
+</details>
+
+<details>
+<summary>📊 <b>Reports</b></summary>
+
+* 📅 [[Attendance Report]]
+* ⚠️ [[Penalty Report]]
+* ⏳ [[Pending Tasks]]
+</details>
 
 ---
-* 🏠 [[Home]]
-* ❓ [[FAQ]]
-* 💡 [[Solution]]
+### ⚙️ System Controls
 * 📝 [[To-Do]]
-* 📊 [[Reports]]
-* ⚙️ [[Settings]]
+* 🤖 [[Android Apps]]
+* 🎯 [[Manage Goals]]
+* ⌛ [[Cron Jobs]]
+* 🛠️ [[Settings]]
 
 ---
 * 🏠 [[Home]]
