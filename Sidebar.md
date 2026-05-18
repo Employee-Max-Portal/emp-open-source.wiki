@@ -1,14 +1,26 @@
-### [SOHUB Connect Docs](Home)
+### 🏢 EMP - Business OS
+
 ---
-* [🏠 Dashboard](Dashboard)
-* [📞 Voice](Voice)
-* [🏢 PBX](PBX)
-  * [👤 Operator Panel](Operator-Panel)
-* [🔊 Sound Files](Sound-Files)
-* [⚙️ Call Flow](Call-Flow)
-* [🔗 Click To Connect](Click-To-Connect)
-* [⚡ Hotscan](Hotscan)
-* [📊 Call Reports](Call-Reports)
-* [🎫 Tickets](Tickets)
-* [💳 Wallet](Wallet)
-* [📲 Get SoftPhone](Get-SoftPhone)
+* 📊 **[[Dashboard]]**
+  * 🖥️ [[EMP Dashboard]]
+  * 🔄 [[RDC - Dashboard]]
+  * ✅ [[Tasks - Dashboard]]
+  * 📈 [[Goal - Dashboard]]
+
+### 🛠️ Core Modules
+* 💼 [[Work Intake]]
+* 🔔 [[Activity Feeds]]
+* 👥 [[Human Resource]]
+* ⚖️ [[Rules & Policy]]
+* 📦 [[Shipment Management]]
+
+### 📘 Resources
+* 📅 [[Calendar]]
+* 📝 [[To-Do]]
+* 📊 [[Reports]]
+* ⚙️ [[Settings]]
+
+---
+* 🏠 [[Home]]
+* ❓ [[FAQ]]
+* 💡 [[Solution]]
