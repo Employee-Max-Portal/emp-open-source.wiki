@@ -16,6 +16,44 @@
 
 ### 📘 Resources
 * 📅 [[Calendar]]
+
+
+
+### 🏢 EMP - Business OS
+
+---
+* 📊 **[[Dashboard]]**
+
+<details>
+<summary>💼 <b>Work Intake</b></summary>
+  
+* 📄 [[Standard Requests]]
+* 🚨 [[Urgent Issues]]
+* 💬 [[Discussion]]
+* 📅 [[Planned Execution]]
+</details>
+
+<details>
+<summary>🔔 <b>Activity Feeds</b></summary>
+  
+* 📢 [[Notifications]]
+* 📜 [[Activity Logs]]
+* 🗑️ [[Scrap Tasks]]
+* 📝 [[Work Summary]]
+</details>
+
+---
+### 🛠️ Other Modules
+* 👥 [[Human Resource]]
+* ⚖️ [[Rules & Policy]]
+* 📦 [[Shipment Management]]
+* 📊 [[Reports]]
+* ⚙️ [[Settings]]
+
+---
+* 🏠 [[Home]]
+* ❓ [[FAQ]]
+* 💡 [[Solution]]
 * 📝 [[To-Do]]
 * 📊 [[Reports]]
 * ⚙️ [[Settings]]
