@@ -3,12 +3,13 @@
 ---
 * 📊 **[[Dashboard]]**
 <details>
-<summary>💼 <b>Work Intake</b></summary>
+<summary>💼 <b></b>Dashboard</summary>
   
-* 📄 [[Standard Requests]]
-* 🚨 [[Urgent Issues]]
-* 💬 [[Discussion]]
-* 📅 [[Planned Execution]]
+
+  * 🖥️ [[EMP Dashboard]]
+  * 🔄 [[RDC - Dashboard]]
+  * ✅ [[Tasks - Dashboard]]
+  * 📈 [[Goal - Dashboard]]
 </details>
 
 <details>
